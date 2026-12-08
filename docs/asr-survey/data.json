@@ -1,25 +1,25 @@
 {
-  "n": 53,
-  "updated": "2026-12-08T00:42:10.128Z",
+  "n": 56,
+  "updated": "2026-12-08T02:41:06.000Z",
   "counts": {
     "1": {
       "10–49 hours": 24,
       "100–249 hours": 7,
       "250–500 hours": 1,
-      "50–99 hours": 17,
+      "50–99 hours": 20,
       "Less than 10 hours": 2,
       "More than 500 hours": 2
     },
     "2": {
       "Exclusively solo": 20,
-      "Mostly solo": 19,
-      "Solo and co-op equally": 10,
+      "Mostly solo": 21,
+      "Solo and co-op equally": 11,
       "Exclusively co-op": 1,
       "Mostly co-op": 3
     },
     "3": {
-      "Heroic II": 6,
-      "Heroic V": 31,
+      "Heroic II": 7,
+      "Heroic V": 33,
       "Normal": 4,
       "Heroic III": 5,
       "I haven't completed a Normal run yet": 1,
@@ -27,93 +27,95 @@
       "Heroic I": 3
     },
     "4": {
-      "Slightly too hard": 12,
+      "Slightly too hard": 13,
       "Well balanced": 22,
-      "Slightly too easy": 8,
+      "Slightly too easy": 9,
       "N/A": 2,
-      "Much too hard": 4,
+      "Much too hard": 5,
       "Much too easy": 5
     },
     "5": {
-      "Well balanced": 26,
-      "Slightly too hard": 11,
+      "Well balanced": 27,
+      "Slightly too hard": 13,
       "Much too hard": 3,
       "Slightly too easy": 10,
       "N/A": 2,
       "Much too easy": 1
     },
     "6": {
-      "Well balanced": 17,
-      "N/A": 8,
-      "Slightly too hard": 9,
+      "Well balanced": 18,
+      "N/A": 9,
+      "Slightly too hard": 10,
       "Slightly too easy": 7,
       "Much too easy": 7,
       "Much too hard": 5
     },
     "7": {
       "Well balanced": 27,
-      "Slightly too easy": 9,
-      "Much too easy": 14,
+      "Slightly too easy": 10,
+      "Much too easy": 15,
       "Slightly too hard": 2,
-      "Much too hard": 1
+      "Much too hard": 1,
+      "N/A": 1
     },
     "8": {
-      "Well balanced": 25,
+      "Well balanced": 26,
       "Slightly too easy": 17,
-      "N/A": 4,
+      "N/A": 5,
       "Slightly too hard": 3,
-      "Much too easy": 4
+      "Much too easy": 5
     },
     "9": {
       "Well balanced": 26,
-      "Slightly too easy": 11,
-      "N/A": 9,
-      "Slightly too hard": 3,
+      "Slightly too easy": 12,
+      "N/A": 10,
+      "Slightly too hard": 4,
       "Much too easy": 3,
       "Much too hard": 1
     },
     "10": {
-      "N/A": 15,
+      "N/A": 16,
       "Slightly too easy": 10,
-      "Well balanced": 22,
+      "Well balanced": 23,
       "Slightly too hard": 5,
-      "Much too easy": 1
-    },
-    "11": {
-      "N/A": 19,
-      "Slightly too easy": 7,
-      "Well balanced": 16,
-      "Slightly too hard": 7,
-      "Much too easy": 3,
+      "Much too easy": 1,
       "Much too hard": 1
     },
+    "11": {
+      "N/A": 20,
+      "Slightly too easy": 7,
+      "Well balanced": 17,
+      "Slightly too hard": 7,
+      "Much too easy": 3,
+      "Much too hard": 2
+    },
     "12": {
-      "N/A": 18,
+      "N/A": 19,
       "Slightly too easy": 6,
-      "Well balanced": 13,
+      "Well balanced": 14,
       "Slightly too hard": 9,
-      "Much too hard": 3,
+      "Much too hard": 4,
       "Much too easy": 4
     },
     "13": {
-      "Well balanced": 34,
-      "Slightly too hard": 6,
+      "Well balanced": 35,
+      "Slightly too hard": 7,
       "Much too hard": 1,
       "Much too easy": 3,
-      "N/A": 3,
+      "N/A": 4,
       "Slightly too easy": 6
     },
     "14": {
-      "Slightly too hard": 5,
-      "N/A": 24,
+      "Slightly too hard": 6,
+      "N/A": 26,
       "Well balanced": 12,
       "Much too hard": 9,
       "Much too easy": 2,
       "Slightly too easy": 1
     },
     "15": {
-      "Slightly too hard": 3,
-      "N/A": 28,
+      "Slightly too hard": 4,
+      "N/A": 30,
       "Well balanced": 16,
       "Much too hard": 2,
       "Much too easy": 2,
@@ -121,78 +123,79 @@
     },
     "16": {
       "Much too hard": 1,
-      "N/A": 41,
+      "N/A": 43,
       "Well balanced": 8,
       "Much too easy": 2,
-      "Slightly too easy": 1
+      "Slightly too easy": 1,
+      "Slightly too hard": 1
     },
     "17": {
-      "Slightly too hard": 7,
+      "Slightly too hard": 8,
       "Well balanced": 9,
       "Slightly too easy": 6,
-      "N/A": 27,
+      "N/A": 29,
       "Much too easy": 2,
       "Much too hard": 2
     },
     "18": {
       "Difficulty progression feels well balanced": 13,
       "Difficulty increases slightly too slowly": 7,
-      "Not enough experience to judge": 13,
+      "Not enough experience to judge": 14,
       "Difficulty increases slightly too quickly": 10,
       "Difficulty progression feels inconsistent": 5,
-      "Difficulty increases much too quickly": 2,
+      "Difficulty increases much too quickly": 4,
       "Difficulty increases much too slowly": 3
     },
     "19": {
-      "Slightly too slow": 24,
+      "Slightly too slow": 26,
       "Much too slow": 13,
       "Well balanced and rewarding": 11,
-      "Not enough experience to judge": 2,
+      "Not enough experience to judge": 3,
       "Slightly too fast": 2,
       "Much too fast": 1
     },
     "20": {
       "Not enough experience to compare": 23,
-      "Solo is much easier": 3,
+      "Solo is much easier": 4,
       "Solo is much harder": 3,
       "Solo is slightly harder": 6,
-      "Solo is slightly easier": 11,
+      "Solo is slightly easier": 13,
       "Both feel equally balanced": 7
     },
     "21": {
       "Keep the overall difficulty but improve individual balance": 25,
-      "Keep the current overall difficulty": 7,
-      "No preference": 2,
+      "Keep the current overall difficulty": 8,
+      "No preference": 3,
       "Make the game slightly harder": 10,
-      "Make the game slightly easier": 7,
+      "Make the game slightly easier": 8,
       "Make the game significantly harder": 2
     },
     "22": {
       "A more accessible early game": 12,
-      "Better class and build balancing": 47,
-      "Optional difficulty modifiers": 20,
+      "Better class and build balancing": 49,
+      "Optional difficulty modifiers": 21,
       "Better progression between difficulty levels": 20,
-      "Better solo vs. co-op balancing": 8,
+      "Better solo vs. co-op balancing": 9,
       "A more challenging endgame": 18,
-      "More challenging boss mechanics": 15,
-      "An easier difficulty for casual players": 4,
-      "Harder difficulties beyond Heroic V": 19,
+      "More challenging boss mechanics": 16,
+      "An easier difficulty for casual players": 5,
+      "Harder difficulties beyond Heroic V": 20,
       "Better difficulty scaling between zones": 10,
-      "Better balancing between game modes": 7
+      "Better balancing between game modes": 8
     },
     "23": {
-      "Lack of clear progression guidance": 16,
-      "Randomness and loot RNG": 28,
-      "Class or build imbalance": 36,
-      "Slow equipment progression": 30,
-      "Difficulty spikes between zones": 8,
+      "Lack of clear progression guidance": 17,
+      "Randomness and loot RNG": 30,
+      "Class or build imbalance": 38,
+      "Slow equipment progression": 31,
+      "Difficulty spikes between zones": 10,
       "Nothing — I'm happy with the current difficulty": 3,
       "Enemy health": 4,
       "Enemy damage": 6,
       "Boss mechanics": 7,
       "Difficulty spikes between difficulty levels": 5,
       "Enemy density": 2,
-      "Solo vs. co-op imbalance": 3
+      "Solo vs. co-op imbalance": 4
     }
   },
   "comments": 22
