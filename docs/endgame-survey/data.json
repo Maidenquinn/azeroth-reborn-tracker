@@ -1,0 +1,654 @@
+{
+  "respondents": 12,
+  "updatedAt": "2026-12-11T15:20:30.326Z",
+  "sets": [
+    {
+      "class": "Warrior",
+      "tier": "Exotic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 2,
+          "mean": 5.5
+        },
+        "Gameplay enjoyment": {
+          "n": 2,
+          "mean": 7
+        },
+        "Perceived power level": {
+          "n": 2,
+          "mean": 7
+        }
+      }
+    },
+    {
+      "class": "Warrior",
+      "tier": "Mythic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 1,
+          "mean": 4
+        },
+        "Gameplay enjoyment": {
+          "n": 2,
+          "mean": 6
+        },
+        "Perceived power level": {
+          "n": 1,
+          "mean": 6
+        }
+      }
+    },
+    {
+      "class": "Warrior",
+      "tier": "Elementium",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 2,
+          "mean": 3.5
+        },
+        "Gameplay enjoyment": {
+          "n": 3,
+          "mean": 5.33
+        },
+        "Perceived power level": {
+          "n": 2,
+          "mean": 3
+        }
+      }
+    },
+    {
+      "class": "Paladin",
+      "tier": "Exotic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 3,
+          "mean": 6.67
+        },
+        "Gameplay enjoyment": {
+          "n": 3,
+          "mean": 4
+        },
+        "Perceived power level": {
+          "n": 3,
+          "mean": 4
+        }
+      }
+    },
+    {
+      "class": "Paladin",
+      "tier": "Mythic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 2,
+          "mean": 5
+        },
+        "Gameplay enjoyment": {
+          "n": 2,
+          "mean": 4
+        },
+        "Perceived power level": {
+          "n": 2,
+          "mean": 3.5
+        }
+      }
+    },
+    {
+      "class": "Paladin",
+      "tier": "Elementium",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 2,
+          "mean": 8
+        },
+        "Gameplay enjoyment": {
+          "n": 2,
+          "mean": 7
+        },
+        "Perceived power level": {
+          "n": 2,
+          "mean": 6.5
+        }
+      }
+    },
+    {
+      "class": "Hunter",
+      "tier": "Exotic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 0,
+          "mean": null
+        },
+        "Gameplay enjoyment": {
+          "n": 0,
+          "mean": null
+        },
+        "Perceived power level": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "class": "Hunter",
+      "tier": "Mythic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 1,
+          "mean": 10
+        },
+        "Gameplay enjoyment": {
+          "n": 1,
+          "mean": 6
+        },
+        "Perceived power level": {
+          "n": 1,
+          "mean": 10
+        }
+      }
+    },
+    {
+      "class": "Hunter",
+      "tier": "Elementium",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 0,
+          "mean": null
+        },
+        "Gameplay enjoyment": {
+          "n": 0,
+          "mean": null
+        },
+        "Perceived power level": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "class": "Rogue",
+      "tier": "Exotic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 2,
+          "mean": 5
+        },
+        "Gameplay enjoyment": {
+          "n": 2,
+          "mean": 4
+        },
+        "Perceived power level": {
+          "n": 2,
+          "mean": 5
+        }
+      }
+    },
+    {
+      "class": "Rogue",
+      "tier": "Mythic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 2,
+          "mean": 5
+        },
+        "Gameplay enjoyment": {
+          "n": 2,
+          "mean": 4
+        },
+        "Perceived power level": {
+          "n": 2,
+          "mean": 4
+        }
+      }
+    },
+    {
+      "class": "Rogue",
+      "tier": "Elementium",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 2,
+          "mean": 4.5
+        },
+        "Gameplay enjoyment": {
+          "n": 2,
+          "mean": 5
+        },
+        "Perceived power level": {
+          "n": 2,
+          "mean": 4
+        }
+      }
+    },
+    {
+      "class": "Priest",
+      "tier": "Exotic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 1,
+          "mean": 5
+        },
+        "Gameplay enjoyment": {
+          "n": 1,
+          "mean": 6
+        },
+        "Perceived power level": {
+          "n": 1,
+          "mean": 5
+        }
+      }
+    },
+    {
+      "class": "Priest",
+      "tier": "Mythic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 1,
+          "mean": 1
+        },
+        "Gameplay enjoyment": {
+          "n": 1,
+          "mean": 1
+        },
+        "Perceived power level": {
+          "n": 1,
+          "mean": 1
+        }
+      }
+    },
+    {
+      "class": "Priest",
+      "tier": "Elementium",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 2,
+          "mean": 8.5
+        },
+        "Gameplay enjoyment": {
+          "n": 2,
+          "mean": 8
+        },
+        "Perceived power level": {
+          "n": 2,
+          "mean": 6.5
+        }
+      }
+    },
+    {
+      "class": "Death Knight",
+      "tier": "Exotic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 0,
+          "mean": null
+        },
+        "Gameplay enjoyment": {
+          "n": 0,
+          "mean": null
+        },
+        "Perceived power level": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "class": "Death Knight",
+      "tier": "Mythic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 0,
+          "mean": null
+        },
+        "Gameplay enjoyment": {
+          "n": 0,
+          "mean": null
+        },
+        "Perceived power level": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "class": "Death Knight",
+      "tier": "Elementium",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 0,
+          "mean": null
+        },
+        "Gameplay enjoyment": {
+          "n": 0,
+          "mean": null
+        },
+        "Perceived power level": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "class": "Shaman",
+      "tier": "Exotic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 2,
+          "mean": 8.5
+        },
+        "Gameplay enjoyment": {
+          "n": 2,
+          "mean": 8
+        },
+        "Perceived power level": {
+          "n": 2,
+          "mean": 6
+        }
+      }
+    },
+    {
+      "class": "Shaman",
+      "tier": "Mythic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 1,
+          "mean": 5
+        },
+        "Gameplay enjoyment": {
+          "n": 1,
+          "mean": 7
+        },
+        "Perceived power level": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "class": "Shaman",
+      "tier": "Elementium",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 1,
+          "mean": 10
+        },
+        "Gameplay enjoyment": {
+          "n": 1,
+          "mean": 9
+        },
+        "Perceived power level": {
+          "n": 1,
+          "mean": 9
+        }
+      }
+    },
+    {
+      "class": "Mage",
+      "tier": "Exotic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 3,
+          "mean": 7
+        },
+        "Gameplay enjoyment": {
+          "n": 3,
+          "mean": 6.33
+        },
+        "Perceived power level": {
+          "n": 3,
+          "mean": 7
+        }
+      }
+    },
+    {
+      "class": "Mage",
+      "tier": "Mythic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 3,
+          "mean": 6.67
+        },
+        "Gameplay enjoyment": {
+          "n": 3,
+          "mean": 5.67
+        },
+        "Perceived power level": {
+          "n": 3,
+          "mean": 5.33
+        }
+      }
+    },
+    {
+      "class": "Mage",
+      "tier": "Elementium",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 3,
+          "mean": 7.33
+        },
+        "Gameplay enjoyment": {
+          "n": 3,
+          "mean": 7.33
+        },
+        "Perceived power level": {
+          "n": 3,
+          "mean": 8.33
+        }
+      }
+    },
+    {
+      "class": "Warlock",
+      "tier": "Exotic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 0,
+          "mean": null
+        },
+        "Gameplay enjoyment": {
+          "n": 0,
+          "mean": null
+        },
+        "Perceived power level": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "class": "Warlock",
+      "tier": "Mythic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 1,
+          "mean": 6
+        },
+        "Gameplay enjoyment": {
+          "n": 1,
+          "mean": 6
+        },
+        "Perceived power level": {
+          "n": 1,
+          "mean": 6
+        }
+      }
+    },
+    {
+      "class": "Warlock",
+      "tier": "Elementium",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 1,
+          "mean": 6
+        },
+        "Gameplay enjoyment": {
+          "n": 1,
+          "mean": 6
+        },
+        "Perceived power level": {
+          "n": 1,
+          "mean": 6
+        }
+      }
+    },
+    {
+      "class": "Monk",
+      "tier": "Exotic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 0,
+          "mean": null
+        },
+        "Gameplay enjoyment": {
+          "n": 0,
+          "mean": null
+        },
+        "Perceived power level": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "class": "Monk",
+      "tier": "Mythic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 0,
+          "mean": null
+        },
+        "Gameplay enjoyment": {
+          "n": 0,
+          "mean": null
+        },
+        "Perceived power level": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "class": "Monk",
+      "tier": "Elementium",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 0,
+          "mean": null
+        },
+        "Gameplay enjoyment": {
+          "n": 0,
+          "mean": null
+        },
+        "Perceived power level": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "class": "Druid",
+      "tier": "Exotic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 2,
+          "mean": 4
+        },
+        "Gameplay enjoyment": {
+          "n": 2,
+          "mean": 4
+        },
+        "Perceived power level": {
+          "n": 2,
+          "mean": 2
+        }
+      }
+    },
+    {
+      "class": "Druid",
+      "tier": "Mythic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 3,
+          "mean": 8.67
+        },
+        "Gameplay enjoyment": {
+          "n": 3,
+          "mean": 8
+        },
+        "Perceived power level": {
+          "n": 3,
+          "mean": 9
+        }
+      }
+    },
+    {
+      "class": "Druid",
+      "tier": "Elementium",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 3,
+          "mean": 7.33
+        },
+        "Gameplay enjoyment": {
+          "n": 3,
+          "mean": 7.67
+        },
+        "Perceived power level": {
+          "n": 3,
+          "mean": 8.33
+        }
+      }
+    },
+    {
+      "class": "Demon Hunter",
+      "tier": "Exotic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 0,
+          "mean": null
+        },
+        "Gameplay enjoyment": {
+          "n": 0,
+          "mean": null
+        },
+        "Perceived power level": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "class": "Demon Hunter",
+      "tier": "Mythic",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 0,
+          "mean": null
+        },
+        "Gameplay enjoyment": {
+          "n": 0,
+          "mean": null
+        },
+        "Perceived power level": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "class": "Demon Hunter",
+      "tier": "Elementium",
+      "ratings": {
+        "Overall appreciation": {
+          "n": 0,
+          "mean": null
+        },
+        "Gameplay enjoyment": {
+          "n": 0,
+          "mean": null
+        },
+        "Perceived power level": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    }
+  ]
+}
