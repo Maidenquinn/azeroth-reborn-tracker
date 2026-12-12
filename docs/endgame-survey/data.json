@@ -1,6 +1,7 @@
 {
-  "respondents": 28,
-  "updatedAt": "2026-12-12T00:14:22.661Z",
+  "schemaVersion": 3,
+  "respondents": 32,
+  "updatedAt": "2026-12-12T15:37:33.187Z",
   "sets": [
     {
       "class": "Warrior",
@@ -24,7 +25,12 @@
           "median": 6,
           "sd": 1.72,
           "na": 1,
-          "missing": 22
+          "missing": 26,
+          "invalid": 0,
+          "low": 1,
+          "high": 1,
+          "lowPercent": 20,
+          "highPercent": 20
         },
         "Gameplay enjoyment": {
           "n": 5,
@@ -44,7 +50,12 @@
           "median": 6,
           "sd": 2.56,
           "na": 1,
-          "missing": 22
+          "missing": 26,
+          "invalid": 0,
+          "low": 2,
+          "high": 2,
+          "lowPercent": 40,
+          "highPercent": 40
         },
         "Perceived power level": {
           "n": 5,
@@ -64,7 +75,12 @@
           "median": 6,
           "sd": 1.5,
           "na": 1,
-          "missing": 22
+          "missing": 26,
+          "invalid": 0,
+          "low": 1,
+          "high": 2,
+          "lowPercent": 20,
+          "highPercent": 40
         }
       },
       "commentCount": 2
@@ -91,7 +107,12 @@
           "median": 4,
           "sd": 1.25,
           "na": 3,
-          "missing": 22
+          "missing": 26,
+          "invalid": 0,
+          "low": 2,
+          "high": 0,
+          "lowPercent": 66.67,
+          "highPercent": 0
         },
         "Gameplay enjoyment": {
           "n": 4,
@@ -111,7 +132,12 @@
           "median": 5.5,
           "sd": 2.38,
           "na": 2,
-          "missing": 22
+          "missing": 26,
+          "invalid": 0,
+          "low": 2,
+          "high": 1,
+          "lowPercent": 50,
+          "highPercent": 25
         },
         "Perceived power level": {
           "n": 3,
@@ -131,7 +157,12 @@
           "median": 6,
           "sd": 0.94,
           "na": 3,
-          "missing": 22
+          "missing": 26,
+          "invalid": 0,
+          "low": 1,
+          "high": 0,
+          "lowPercent": 33.33,
+          "highPercent": 0
         }
       },
       "commentCount": 0
@@ -158,7 +189,12 @@
           "median": 5,
           "sd": 2.15,
           "na": 1,
-          "missing": 22
+          "missing": 26,
+          "invalid": 0,
+          "low": 2,
+          "high": 0,
+          "lowPercent": 40,
+          "highPercent": 0
         },
         "Gameplay enjoyment": {
           "n": 6,
@@ -178,7 +214,12 @@
           "median": 4.5,
           "sd": 2.5,
           "na": 0,
-          "missing": 22
+          "missing": 26,
+          "invalid": 0,
+          "low": 3,
+          "high": 1,
+          "lowPercent": 50,
+          "highPercent": 16.67
         },
         "Perceived power level": {
           "n": 5,
@@ -198,7 +239,12 @@
           "median": 4,
           "sd": 2.24,
           "na": 1,
-          "missing": 22
+          "missing": 26,
+          "invalid": 0,
+          "low": 3,
+          "high": 1,
+          "lowPercent": 60,
+          "highPercent": 20
         }
       },
       "commentCount": 1
@@ -225,7 +271,12 @@
           "median": 5.5,
           "sd": 2.74,
           "na": 2,
-          "missing": 22
+          "missing": 26,
+          "invalid": 0,
+          "low": 2,
+          "high": 1,
+          "lowPercent": 50,
+          "highPercent": 25
         },
         "Gameplay enjoyment": {
           "n": 4,
@@ -245,7 +296,12 @@
           "median": 3,
           "sd": 2.28,
           "na": 2,
-          "missing": 22
+          "missing": 26,
+          "invalid": 0,
+          "low": 2,
+          "high": 0,
+          "lowPercent": 50,
+          "highPercent": 0
         },
         "Perceived power level": {
           "n": 4,
@@ -265,7 +321,12 @@
           "median": 2,
           "sd": 2.77,
           "na": 2,
-          "missing": 22
+          "missing": 26,
+          "invalid": 0,
+          "low": 3,
+          "high": 1,
+          "lowPercent": 75,
+          "highPercent": 25
         }
       },
       "commentCount": 3
@@ -292,7 +353,12 @@
           "median": 3,
           "sd": 2.16,
           "na": 3,
-          "missing": 22
+          "missing": 26,
+          "invalid": 0,
+          "low": 2,
+          "high": 0,
+          "lowPercent": 66.67,
+          "highPercent": 0
         },
         "Gameplay enjoyment": {
           "n": 3,
@@ -312,7 +378,12 @@
           "median": 2,
           "sd": 2.62,
           "na": 3,
-          "missing": 22
+          "missing": 26,
+          "invalid": 0,
+          "low": 2,
+          "high": 0,
+          "lowPercent": 66.67,
+          "highPercent": 0
         },
         "Perceived power level": {
           "n": 3,
@@ -332,7 +403,12 @@
           "median": 3,
           "sd": 0.47,
           "na": 3,
-          "missing": 22
+          "missing": 26,
+          "invalid": 0,
+          "low": 3,
+          "high": 0,
+          "lowPercent": 100,
+          "highPercent": 0
         }
       },
       "commentCount": 2
@@ -359,7 +435,12 @@
           "median": 8,
           "sd": 2.53,
           "na": 1,
-          "missing": 22
+          "missing": 26,
+          "invalid": 0,
+          "low": 1,
+          "high": 4,
+          "lowPercent": 20,
+          "highPercent": 80
         },
         "Gameplay enjoyment": {
           "n": 5,
@@ -379,7 +460,12 @@
           "median": 8,
           "sd": 2.71,
           "na": 1,
-          "missing": 22
+          "missing": 26,
+          "invalid": 0,
+          "low": 1,
+          "high": 3,
+          "lowPercent": 20,
+          "highPercent": 60
         },
         "Perceived power level": {
           "n": 5,
@@ -399,7 +485,12 @@
           "median": 7,
           "sd": 2.45,
           "na": 1,
-          "missing": 22
+          "missing": 26,
+          "invalid": 0,
+          "low": 1,
+          "high": 2,
+          "lowPercent": 20,
+          "highPercent": 40
         }
       },
       "commentCount": 4
@@ -426,7 +517,12 @@
           "median": 6,
           "sd": 2.32,
           "na": 1,
-          "missing": 20
+          "missing": 24,
+          "invalid": 0,
+          "low": 2,
+          "high": 2,
+          "lowPercent": 28.57,
+          "highPercent": 28.57
         },
         "Gameplay enjoyment": {
           "n": 7,
@@ -446,7 +542,12 @@
           "median": 5,
           "sd": 2.1,
           "na": 1,
-          "missing": 20
+          "missing": 24,
+          "invalid": 0,
+          "low": 3,
+          "high": 1,
+          "lowPercent": 42.86,
+          "highPercent": 14.29
         },
         "Perceived power level": {
           "n": 7,
@@ -466,7 +567,12 @@
           "median": 10,
           "sd": 3.41,
           "na": 1,
-          "missing": 20
+          "missing": 24,
+          "invalid": 0,
+          "low": 2,
+          "high": 4,
+          "lowPercent": 28.57,
+          "highPercent": 57.14
         }
       },
       "commentCount": 4
@@ -493,7 +599,12 @@
           "median": 3,
           "sd": 3.56,
           "na": 5,
-          "missing": 20
+          "missing": 24,
+          "invalid": 0,
+          "low": 2,
+          "high": 1,
+          "lowPercent": 66.67,
+          "highPercent": 33.33
         },
         "Gameplay enjoyment": {
           "n": 3,
@@ -513,7 +624,12 @@
           "median": 6,
           "sd": 1.89,
           "na": 5,
-          "missing": 20
+          "missing": 24,
+          "invalid": 0,
+          "low": 1,
+          "high": 0,
+          "lowPercent": 33.33,
+          "highPercent": 0
         },
         "Perceived power level": {
           "n": 4,
@@ -533,7 +649,12 @@
           "median": 1.5,
           "sd": 3.77,
           "na": 4,
-          "missing": 20
+          "missing": 24,
+          "invalid": 0,
+          "low": 3,
+          "high": 1,
+          "lowPercent": 75,
+          "highPercent": 25
         }
       },
       "commentCount": 1
@@ -560,7 +681,12 @@
           "median": 7,
           "sd": 2.87,
           "na": 2,
-          "missing": 20
+          "missing": 24,
+          "invalid": 0,
+          "low": 1,
+          "high": 2,
+          "lowPercent": 16.67,
+          "highPercent": 33.33
         },
         "Gameplay enjoyment": {
           "n": 6,
@@ -580,7 +706,12 @@
           "median": 8,
           "sd": 2.56,
           "na": 2,
-          "missing": 20
+          "missing": 24,
+          "invalid": 0,
+          "low": 1,
+          "high": 4,
+          "lowPercent": 16.67,
+          "highPercent": 66.67
         },
         "Perceived power level": {
           "n": 6,
@@ -600,7 +731,12 @@
           "median": 6,
           "sd": 3.18,
           "na": 2,
-          "missing": 20
+          "missing": 24,
+          "invalid": 0,
+          "low": 2,
+          "high": 2,
+          "lowPercent": 33.33,
+          "highPercent": 33.33
         }
       },
       "commentCount": 2
@@ -610,14 +746,14 @@
       "tier": "Exotic",
       "ratings": {
         "Overall appreciation": {
-          "n": 3,
-          "mean": 5.33,
+          "n": 4,
+          "mean": 5.25,
           "distribution": [
             0,
             0,
             0,
             0,
-            2,
+            3,
             1,
             0,
             0,
@@ -625,19 +761,24 @@
             0
           ],
           "median": 5,
-          "sd": 0.47,
+          "sd": 0.43,
           "na": 4,
-          "missing": 21
+          "missing": 24,
+          "invalid": 0,
+          "low": 0,
+          "high": 0,
+          "lowPercent": 0,
+          "highPercent": 0
         },
         "Gameplay enjoyment": {
-          "n": 3,
-          "mean": 4.33,
+          "n": 4,
+          "mean": 4.5,
           "distribution": [
             0,
             0,
             1,
             0,
-            2,
+            3,
             0,
             0,
             0,
@@ -645,19 +786,24 @@
             0
           ],
           "median": 5,
-          "sd": 0.94,
+          "sd": 0.87,
           "na": 4,
-          "missing": 21
+          "missing": 24,
+          "invalid": 0,
+          "low": 1,
+          "high": 0,
+          "lowPercent": 25,
+          "highPercent": 0
         },
         "Perceived power level": {
-          "n": 3,
-          "mean": 5.33,
+          "n": 4,
+          "mean": 5.25,
           "distribution": [
             0,
             0,
             0,
             0,
-            2,
+            3,
             1,
             0,
             0,
@@ -665,46 +811,56 @@
             0
           ],
           "median": 5,
-          "sd": 0.47,
+          "sd": 0.43,
           "na": 4,
-          "missing": 21
+          "missing": 24,
+          "invalid": 0,
+          "low": 0,
+          "high": 0,
+          "lowPercent": 0,
+          "highPercent": 0
         }
       },
-      "commentCount": 1
+      "commentCount": 2
     },
     {
       "class": "Rogue",
       "tier": "Mythic",
       "ratings": {
         "Overall appreciation": {
-          "n": 6,
-          "mean": 6.5,
+          "n": 7,
+          "mean": 6.29,
           "distribution": [
             0,
             0,
             1,
             0,
-            2,
+            3,
             0,
             0,
             2,
             0,
             1
           ],
-          "median": 6.5,
-          "sd": 2.36,
+          "median": 5,
+          "sd": 2.25,
           "na": 1,
-          "missing": 21
+          "missing": 24,
+          "invalid": 0,
+          "low": 1,
+          "high": 3,
+          "lowPercent": 14.29,
+          "highPercent": 42.86
         },
         "Gameplay enjoyment": {
-          "n": 6,
+          "n": 7,
           "mean": 5,
           "distribution": [
             0,
             0,
             2,
             0,
-            3,
+            4,
             0,
             0,
             0,
@@ -712,13 +868,18 @@
             0
           ],
           "median": 5,
-          "sd": 2,
+          "sd": 1.85,
           "na": 1,
-          "missing": 21
+          "missing": 24,
+          "invalid": 0,
+          "low": 2,
+          "high": 1,
+          "lowPercent": 28.57,
+          "highPercent": 14.29
         },
         "Perceived power level": {
-          "n": 6,
-          "mean": 6.83,
+          "n": 7,
+          "mean": 6.86,
           "distribution": [
             0,
             0,
@@ -726,28 +887,33 @@
             0,
             2,
             0,
-            0,
+            1,
             1,
             0,
             2
           ],
-          "median": 6.5,
-          "sd": 2.67,
+          "median": 7,
+          "sd": 2.47,
           "na": 1,
-          "missing": 21
+          "missing": 24,
+          "invalid": 0,
+          "low": 1,
+          "high": 3,
+          "lowPercent": 14.29,
+          "highPercent": 42.86
         }
       },
-      "commentCount": 3
+      "commentCount": 4
     },
     {
       "class": "Rogue",
       "tier": "Elementium",
       "ratings": {
         "Overall appreciation": {
-          "n": 7,
-          "mean": 7.29,
+          "n": 8,
+          "mean": 6.5,
           "distribution": [
-            1,
+            2,
             0,
             0,
             0,
@@ -758,16 +924,21 @@
             0,
             2
           ],
-          "median": 8,
-          "sd": 2.81,
+          "median": 7.5,
+          "sd": 3.35,
           "na": 0,
-          "missing": 21
+          "missing": 24,
+          "invalid": 0,
+          "low": 2,
+          "high": 4,
+          "lowPercent": 25,
+          "highPercent": 50
         },
         "Gameplay enjoyment": {
-          "n": 7,
-          "mean": 8,
+          "n": 8,
+          "mean": 7.13,
           "distribution": [
-            1,
+            2,
             0,
             0,
             0,
@@ -779,15 +950,20 @@
             3
           ],
           "median": 9,
-          "sd": 3.02,
+          "sd": 3.66,
           "na": 0,
-          "missing": 21
+          "missing": 24,
+          "invalid": 0,
+          "low": 2,
+          "high": 5,
+          "lowPercent": 25,
+          "highPercent": 62.5
         },
         "Perceived power level": {
-          "n": 7,
-          "mean": 6.43,
+          "n": 8,
+          "mean": 5.75,
           "distribution": [
-            1,
+            2,
             0,
             0,
             0,
@@ -798,21 +974,26 @@
             1,
             1
           ],
-          "median": 7,
-          "sd": 2.72,
+          "median": 6.5,
+          "sd": 3.11,
           "na": 0,
-          "missing": 21
+          "missing": 24,
+          "invalid": 0,
+          "low": 2,
+          "high": 2,
+          "lowPercent": 25,
+          "highPercent": 25
         }
       },
-      "commentCount": 5
+      "commentCount": 6
     },
     {
       "class": "Priest",
       "tier": "Exotic",
       "ratings": {
         "Overall appreciation": {
-          "n": 3,
-          "mean": 5.33,
+          "n": 4,
+          "mean": 5.75,
           "distribution": [
             0,
             0,
@@ -820,19 +1001,24 @@
             0,
             2,
             1,
-            0,
+            1,
             0,
             0,
             0
           ],
-          "median": 5,
-          "sd": 0.47,
+          "median": 5.5,
+          "sd": 0.83,
           "na": 5,
-          "missing": 20
+          "missing": 23,
+          "invalid": 0,
+          "low": 0,
+          "high": 0,
+          "lowPercent": 0,
+          "highPercent": 0
         },
         "Gameplay enjoyment": {
-          "n": 3,
-          "mean": 5.33,
+          "n": 4,
+          "mean": 6.25,
           "distribution": [
             0,
             0,
@@ -842,17 +1028,22 @@
             1,
             0,
             0,
-            0,
+            1,
             0
           ],
-          "median": 5,
-          "sd": 0.47,
+          "median": 5.5,
+          "sd": 1.64,
           "na": 5,
-          "missing": 20
+          "missing": 23,
+          "invalid": 0,
+          "low": 0,
+          "high": 1,
+          "lowPercent": 0,
+          "highPercent": 25
         },
         "Perceived power level": {
-          "n": 3,
-          "mean": 4.67,
+          "n": 4,
+          "mean": 5.75,
           "distribution": [
             0,
             0,
@@ -862,24 +1053,29 @@
             0,
             0,
             0,
-            0,
+            1,
             0
           ],
           "median": 5,
-          "sd": 0.47,
+          "sd": 1.92,
           "na": 5,
-          "missing": 20
+          "missing": 23,
+          "invalid": 0,
+          "low": 1,
+          "high": 1,
+          "lowPercent": 25,
+          "highPercent": 25
         }
       },
-      "commentCount": 2
+      "commentCount": 3
     },
     {
       "class": "Priest",
       "tier": "Mythic",
       "ratings": {
         "Overall appreciation": {
-          "n": 2,
-          "mean": 3,
+          "n": 3,
+          "mean": 4.67,
           "distribution": [
             1,
             0,
@@ -888,18 +1084,23 @@
             1,
             0,
             0,
-            0,
+            1,
             0,
             0
           ],
-          "median": 3,
-          "sd": 2,
+          "median": 5,
+          "sd": 2.87,
           "na": 6,
-          "missing": 20
+          "missing": 23,
+          "invalid": 0,
+          "low": 1,
+          "high": 1,
+          "lowPercent": 33.33,
+          "highPercent": 33.33
         },
         "Gameplay enjoyment": {
-          "n": 2,
-          "mean": 3,
+          "n": 3,
+          "mean": 5,
           "distribution": [
             1,
             0,
@@ -909,19 +1110,24 @@
             0,
             0,
             0,
-            0,
+            1,
             0
           ],
-          "median": 3,
-          "sd": 2,
+          "median": 5,
+          "sd": 3.27,
           "na": 6,
-          "missing": 20
+          "missing": 23,
+          "invalid": 0,
+          "low": 1,
+          "high": 1,
+          "lowPercent": 33.33,
+          "highPercent": 33.33
         },
         "Perceived power level": {
-          "n": 2,
-          "mean": 3,
+          "n": 3,
+          "mean": 2.33,
           "distribution": [
-            1,
+            2,
             0,
             0,
             0,
@@ -932,21 +1138,26 @@
             0,
             0
           ],
-          "median": 3,
-          "sd": 2,
+          "median": 1,
+          "sd": 1.89,
           "na": 6,
-          "missing": 20
+          "missing": 23,
+          "invalid": 0,
+          "low": 2,
+          "high": 0,
+          "lowPercent": 66.67,
+          "highPercent": 0
         }
       },
-      "commentCount": 2
+      "commentCount": 3
     },
     {
       "class": "Priest",
       "tier": "Elementium",
       "ratings": {
         "Overall appreciation": {
-          "n": 8,
-          "mean": 7.5,
+          "n": 9,
+          "mean": 7.67,
           "distribution": [
             0,
             0,
@@ -956,17 +1167,22 @@
             0,
             1,
             0,
-            3,
+            4,
             2
           ],
           "median": 9,
-          "sd": 2.74,
+          "sd": 2.62,
           "na": 0,
-          "missing": 20
+          "missing": 23,
+          "invalid": 0,
+          "low": 2,
+          "high": 6,
+          "lowPercent": 22.22,
+          "highPercent": 66.67
         },
         "Gameplay enjoyment": {
-          "n": 8,
-          "mean": 6.88,
+          "n": 9,
+          "mean": 7.11,
           "distribution": [
             0,
             0,
@@ -976,44 +1192,54 @@
             1,
             1,
             1,
-            2,
+            3,
             1
           ],
-          "median": 7.5,
-          "sd": 2.52,
+          "median": 8,
+          "sd": 2.47,
           "na": 0,
-          "missing": 20
+          "missing": 23,
+          "invalid": 0,
+          "low": 2,
+          "high": 5,
+          "lowPercent": 22.22,
+          "highPercent": 55.56
         },
         "Perceived power level": {
-          "n": 8,
-          "mean": 6.75,
+          "n": 9,
+          "mean": 6.67,
           "distribution": [
             0,
             0,
             3,
             0,
             0,
-            0,
+            1,
             0,
             2,
             1,
             2
           ],
           "median": 8,
-          "sd": 2.99,
+          "sd": 2.83,
           "na": 0,
-          "missing": 20
+          "missing": 23,
+          "invalid": 0,
+          "low": 3,
+          "high": 5,
+          "lowPercent": 33.33,
+          "highPercent": 55.56
         }
       },
-      "commentCount": 7
+      "commentCount": 8
     },
     {
       "class": "Death Knight",
       "tier": "Exotic",
       "ratings": {
         "Overall appreciation": {
-          "n": 6,
-          "mean": 7.33,
+          "n": 7,
+          "mean": 7.43,
           "distribution": [
             0,
             0,
@@ -1022,18 +1248,23 @@
             1,
             1,
             2,
-            0,
+            1,
             1,
             1
           ],
           "median": 7,
-          "sd": 1.7,
+          "sd": 1.59,
           "na": 0,
-          "missing": 22
+          "missing": 25,
+          "invalid": 0,
+          "low": 0,
+          "high": 3,
+          "lowPercent": 0,
+          "highPercent": 42.86
         },
         "Gameplay enjoyment": {
-          "n": 6,
-          "mean": 6.67,
+          "n": 7,
+          "mean": 6.71,
           "distribution": [
             0,
             0,
@@ -1041,25 +1272,30 @@
             0,
             0,
             1,
-            1,
+            2,
             3,
             0,
             0
           ],
-          "median": 7.5,
-          "sd": 1.8,
+          "median": 7,
+          "sd": 1.67,
           "na": 0,
-          "missing": 22
+          "missing": 25,
+          "invalid": 0,
+          "low": 1,
+          "high": 3,
+          "lowPercent": 14.29,
+          "highPercent": 42.86
         },
         "Perceived power level": {
-          "n": 6,
-          "mean": 6.83,
+          "n": 7,
+          "mean": 6.57,
           "distribution": [
             0,
             1,
             0,
             0,
-            0,
+            1,
             1,
             2,
             0,
@@ -1067,22 +1303,27 @@
             1
           ],
           "median": 7,
-          "sd": 2.54,
+          "sd": 2.44,
           "na": 0,
-          "missing": 22
+          "missing": 25,
+          "invalid": 0,
+          "low": 1,
+          "high": 2,
+          "lowPercent": 14.29,
+          "highPercent": 28.57
         }
       },
-      "commentCount": 5
+      "commentCount": 6
     },
     {
       "class": "Death Knight",
       "tier": "Mythic",
       "ratings": {
         "Overall appreciation": {
-          "n": 3,
-          "mean": 4.67,
+          "n": 4,
+          "mean": 3.75,
           "distribution": [
-            0,
+            1,
             0,
             0,
             1,
@@ -1093,16 +1334,21 @@
             0,
             0
           ],
-          "median": 5,
-          "sd": 0.47,
+          "median": 4.5,
+          "sd": 1.64,
           "na": 3,
-          "missing": 22
+          "missing": 25,
+          "invalid": 0,
+          "low": 2,
+          "high": 0,
+          "lowPercent": 50,
+          "highPercent": 0
         },
         "Gameplay enjoyment": {
-          "n": 3,
-          "mean": 5.33,
+          "n": 4,
+          "mean": 4.25,
           "distribution": [
-            0,
+            1,
             0,
             1,
             1,
@@ -1111,43 +1357,53 @@
             0,
             0,
             1,
+            0
+          ],
+          "median": 3.5,
+          "sd": 2.95,
+          "na": 3,
+          "missing": 25,
+          "invalid": 0,
+          "low": 3,
+          "high": 1,
+          "lowPercent": 75,
+          "highPercent": 25
+        },
+        "Perceived power level": {
+          "n": 4,
+          "mean": 4.25,
+          "distribution": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
             0
           ],
           "median": 4,
-          "sd": 2.62,
+          "sd": 2.59,
           "na": 3,
-          "missing": 22
-        },
-        "Perceived power level": {
-          "n": 3,
-          "mean": 5.33,
-          "distribution": [
-            0,
-            0,
-            1,
-            0,
-            1,
-            0,
-            0,
-            1,
-            0,
-            0
-          ],
-          "median": 5,
-          "sd": 2.05,
-          "na": 3,
-          "missing": 22
+          "missing": 25,
+          "invalid": 0,
+          "low": 2,
+          "high": 1,
+          "lowPercent": 50,
+          "highPercent": 25
         }
       },
-      "commentCount": 4
+      "commentCount": 5
     },
     {
       "class": "Death Knight",
       "tier": "Elementium",
       "ratings": {
         "Overall appreciation": {
-          "n": 4,
-          "mean": 7.75,
+          "n": 5,
+          "mean": 7.6,
           "distribution": [
             0,
             0,
@@ -1155,18 +1411,23 @@
             0,
             0,
             0,
-            2,
+            3,
             1,
             1,
             0
           ],
-          "median": 7.5,
-          "sd": 0.83,
+          "median": 7,
+          "sd": 0.8,
           "na": 2,
-          "missing": 22
+          "missing": 25,
+          "invalid": 0,
+          "low": 0,
+          "high": 2,
+          "lowPercent": 0,
+          "highPercent": 40
         },
         "Gameplay enjoyment": {
-          "n": 4,
+          "n": 5,
           "mean": 8,
           "distribution": [
             0,
@@ -1176,18 +1437,23 @@
             1,
             0,
             0,
-            0,
+            1,
             3,
             0
           ],
           "median": 9,
-          "sd": 1.73,
+          "sd": 1.55,
           "na": 2,
-          "missing": 22
+          "missing": 25,
+          "invalid": 0,
+          "low": 0,
+          "high": 4,
+          "lowPercent": 0,
+          "highPercent": 80
         },
         "Perceived power level": {
-          "n": 4,
-          "mean": 4.75,
+          "n": 5,
+          "mean": 5.2,
           "distribution": [
             0,
             0,
@@ -1195,18 +1461,23 @@
             1,
             0,
             2,
-            0,
+            1,
             0,
             0,
             0
           ],
-          "median": 5,
-          "sd": 1.3,
+          "median": 6,
+          "sd": 1.47,
           "na": 2,
-          "missing": 22
+          "missing": 25,
+          "invalid": 0,
+          "low": 2,
+          "high": 0,
+          "lowPercent": 40,
+          "highPercent": 0
         }
       },
-      "commentCount": 3
+      "commentCount": 4
     },
     {
       "class": "Shaman",
@@ -1230,7 +1501,12 @@
           "median": 8,
           "sd": 0.82,
           "na": 0,
-          "missing": 25
+          "missing": 29,
+          "invalid": 0,
+          "low": 0,
+          "high": 2,
+          "lowPercent": 0,
+          "highPercent": 66.67
         },
         "Gameplay enjoyment": {
           "n": 3,
@@ -1250,7 +1526,12 @@
           "median": 7,
           "sd": 1.7,
           "na": 0,
-          "missing": 25
+          "missing": 29,
+          "invalid": 0,
+          "low": 0,
+          "high": 1,
+          "lowPercent": 0,
+          "highPercent": 33.33
         },
         "Perceived power level": {
           "n": 3,
@@ -1270,7 +1551,12 @@
           "median": 6,
           "sd": 0.47,
           "na": 0,
-          "missing": 25
+          "missing": 29,
+          "invalid": 0,
+          "low": 0,
+          "high": 0,
+          "lowPercent": 0,
+          "highPercent": 0
         }
       },
       "commentCount": 3
@@ -1297,7 +1583,12 @@
           "median": 5,
           "sd": 0,
           "na": 2,
-          "missing": 25
+          "missing": 29,
+          "invalid": 0,
+          "low": 0,
+          "high": 0,
+          "lowPercent": 0,
+          "highPercent": 0
         },
         "Gameplay enjoyment": {
           "n": 1,
@@ -1317,7 +1608,12 @@
           "median": 7,
           "sd": 0,
           "na": 2,
-          "missing": 25
+          "missing": 29,
+          "invalid": 0,
+          "low": 0,
+          "high": 0,
+          "lowPercent": 0,
+          "highPercent": 0
         },
         "Perceived power level": {
           "n": 0,
@@ -1337,7 +1633,12 @@
           "median": null,
           "sd": null,
           "na": 3,
-          "missing": 25
+          "missing": 29,
+          "invalid": 0,
+          "low": 0,
+          "high": 0,
+          "lowPercent": null,
+          "highPercent": null
         }
       },
       "commentCount": 1
@@ -1364,7 +1665,12 @@
           "median": 10,
           "sd": 0,
           "na": 2,
-          "missing": 25
+          "missing": 29,
+          "invalid": 0,
+          "low": 0,
+          "high": 1,
+          "lowPercent": 0,
+          "highPercent": 100
         },
         "Gameplay enjoyment": {
           "n": 1,
@@ -1384,7 +1690,12 @@
           "median": 9,
           "sd": 0,
           "na": 2,
-          "missing": 25
+          "missing": 29,
+          "invalid": 0,
+          "low": 0,
+          "high": 1,
+          "lowPercent": 0,
+          "highPercent": 100
         },
         "Perceived power level": {
           "n": 1,
@@ -1404,7 +1715,12 @@
           "median": 9,
           "sd": 0,
           "na": 2,
-          "missing": 25
+          "missing": 29,
+          "invalid": 0,
+          "low": 0,
+          "high": 1,
+          "lowPercent": 0,
+          "highPercent": 100
         }
       },
       "commentCount": 2
@@ -1430,8 +1746,13 @@
           ],
           "median": 7,
           "sd": 0.8,
-          "na": 2,
-          "missing": 21
+          "na": 3,
+          "missing": 24,
+          "invalid": 0,
+          "low": 0,
+          "high": 1,
+          "lowPercent": 0,
+          "highPercent": 20
         },
         "Gameplay enjoyment": {
           "n": 5,
@@ -1450,8 +1771,13 @@
           ],
           "median": 7,
           "sd": 1.5,
-          "na": 2,
-          "missing": 21
+          "na": 3,
+          "missing": 24,
+          "invalid": 0,
+          "low": 0,
+          "high": 2,
+          "lowPercent": 0,
+          "highPercent": 40
         },
         "Perceived power level": {
           "n": 5,
@@ -1470,8 +1796,13 @@
           ],
           "median": 7,
           "sd": 1.41,
-          "na": 2,
-          "missing": 21
+          "na": 3,
+          "missing": 24,
+          "invalid": 0,
+          "low": 0,
+          "high": 2,
+          "lowPercent": 0,
+          "highPercent": 40
         }
       },
       "commentCount": 5
@@ -1497,8 +1828,13 @@
           ],
           "median": 7.5,
           "sd": 1.22,
-          "na": 3,
-          "missing": 21
+          "na": 4,
+          "missing": 24,
+          "invalid": 0,
+          "low": 0,
+          "high": 2,
+          "lowPercent": 0,
+          "highPercent": 50
         },
         "Gameplay enjoyment": {
           "n": 4,
@@ -1517,8 +1853,13 @@
           ],
           "median": 7.5,
           "sd": 2.69,
-          "na": 3,
-          "missing": 21
+          "na": 4,
+          "missing": 24,
+          "invalid": 0,
+          "low": 1,
+          "high": 2,
+          "lowPercent": 25,
+          "highPercent": 50
         },
         "Perceived power level": {
           "n": 4,
@@ -1537,8 +1878,13 @@
           ],
           "median": 7,
           "sd": 2.45,
-          "na": 3,
-          "missing": 21
+          "na": 4,
+          "missing": 24,
+          "invalid": 0,
+          "low": 1,
+          "high": 2,
+          "lowPercent": 25,
+          "highPercent": 50
         }
       },
       "commentCount": 5
@@ -1548,8 +1894,8 @@
       "tier": "Elementium",
       "ratings": {
         "Overall appreciation": {
-          "n": 6,
-          "mean": 7.17,
+          "n": 7,
+          "mean": 7.14,
           "distribution": [
             0,
             0,
@@ -1557,39 +1903,49 @@
             0,
             2,
             1,
-            0,
+            1,
             1,
             1,
             1
           ],
           "median": 7,
-          "sd": 1.95,
+          "sd": 1.81,
           "na": 1,
-          "missing": 21
+          "missing": 24,
+          "invalid": 0,
+          "low": 0,
+          "high": 3,
+          "lowPercent": 0,
+          "highPercent": 42.86
         },
         "Gameplay enjoyment": {
-          "n": 6,
-          "mean": 6.67,
+          "n": 7,
+          "mean": 6.57,
           "distribution": [
             0,
             0,
             0,
             2,
             1,
-            0,
+            1,
             0,
             0,
             3,
             0
           ],
-          "median": 7,
-          "sd": 2.36,
+          "median": 6,
+          "sd": 2.19,
           "na": 1,
-          "missing": 21
+          "missing": 24,
+          "invalid": 0,
+          "low": 2,
+          "high": 3,
+          "lowPercent": 28.57,
+          "highPercent": 42.86
         },
         "Perceived power level": {
-          "n": 6,
-          "mean": 8.33,
+          "n": 7,
+          "mean": 8.14,
           "distribution": [
             0,
             0,
@@ -1597,18 +1953,23 @@
             0,
             0,
             0,
-            1,
+            2,
             3,
             1,
             1
           ],
           "median": 8,
-          "sd": 0.94,
+          "sd": 0.99,
           "na": 1,
-          "missing": 21
+          "missing": 24,
+          "invalid": 0,
+          "low": 0,
+          "high": 5,
+          "lowPercent": 0,
+          "highPercent": 71.43
         }
       },
-      "commentCount": 7
+      "commentCount": 8
     },
     {
       "class": "Warlock",
@@ -1631,8 +1992,13 @@
           ],
           "median": 4,
           "sd": 2.49,
-          "na": 2,
-          "missing": 23
+          "na": 3,
+          "missing": 26,
+          "invalid": 0,
+          "low": 2,
+          "high": 1,
+          "lowPercent": 66.67,
+          "highPercent": 33.33
         },
         "Gameplay enjoyment": {
           "n": 3,
@@ -1651,8 +2017,13 @@
           ],
           "median": 3,
           "sd": 0.47,
-          "na": 2,
-          "missing": 23
+          "na": 3,
+          "missing": 26,
+          "invalid": 0,
+          "low": 3,
+          "high": 0,
+          "lowPercent": 100,
+          "highPercent": 0
         },
         "Perceived power level": {
           "n": 3,
@@ -1671,8 +2042,13 @@
           ],
           "median": 2,
           "sd": 0.47,
-          "na": 2,
-          "missing": 23
+          "na": 3,
+          "missing": 26,
+          "invalid": 0,
+          "low": 3,
+          "high": 0,
+          "lowPercent": 100,
+          "highPercent": 0
         }
       },
       "commentCount": 4
@@ -1698,8 +2074,13 @@
           ],
           "median": 3.5,
           "sd": 2.5,
-          "na": 3,
-          "missing": 23
+          "na": 4,
+          "missing": 26,
+          "invalid": 0,
+          "low": 1,
+          "high": 0,
+          "lowPercent": 50,
+          "highPercent": 0
         },
         "Gameplay enjoyment": {
           "n": 2,
@@ -1718,8 +2099,13 @@
           ],
           "median": 3.5,
           "sd": 2.5,
-          "na": 3,
-          "missing": 23
+          "na": 4,
+          "missing": 26,
+          "invalid": 0,
+          "low": 1,
+          "high": 0,
+          "lowPercent": 50,
+          "highPercent": 0
         },
         "Perceived power level": {
           "n": 2,
@@ -1738,8 +2124,13 @@
           ],
           "median": 3.5,
           "sd": 2.5,
-          "na": 3,
-          "missing": 23
+          "na": 4,
+          "missing": 26,
+          "invalid": 0,
+          "low": 1,
+          "high": 0,
+          "lowPercent": 50,
+          "highPercent": 0
         }
       },
       "commentCount": 3
@@ -1749,8 +2140,8 @@
       "tier": "Elementium",
       "ratings": {
         "Overall appreciation": {
-          "n": 4,
-          "mean": 6.75,
+          "n": 5,
+          "mean": 7.2,
           "distribution": [
             0,
             0,
@@ -1760,17 +2151,22 @@
             2,
             0,
             0,
-            0,
+            1,
             1
           ],
           "median": 6,
-          "sd": 1.92,
+          "sd": 1.94,
           "na": 1,
-          "missing": 23
+          "missing": 26,
+          "invalid": 0,
+          "low": 0,
+          "high": 2,
+          "lowPercent": 0,
+          "highPercent": 40
         },
         "Gameplay enjoyment": {
-          "n": 4,
-          "mean": 6.25,
+          "n": 5,
+          "mean": 7,
           "distribution": [
             0,
             0,
@@ -1781,16 +2177,21 @@
             0,
             0,
             0,
-            1
+            2
           ],
           "median": 6,
-          "sd": 2.49,
+          "sd": 2.68,
           "na": 1,
-          "missing": 23
+          "missing": 26,
+          "invalid": 0,
+          "low": 1,
+          "high": 2,
+          "lowPercent": 20,
+          "highPercent": 40
         },
         "Perceived power level": {
-          "n": 4,
-          "mean": 6.75,
+          "n": 5,
+          "mean": 6.8,
           "distribution": [
             0,
             0,
@@ -1798,18 +2199,23 @@
             0,
             0,
             1,
-            3,
+            4,
             0,
             0,
             0
           ],
           "median": 7,
-          "sd": 0.43,
+          "sd": 0.4,
           "na": 1,
-          "missing": 23
+          "missing": 26,
+          "invalid": 0,
+          "low": 0,
+          "high": 0,
+          "lowPercent": 0,
+          "highPercent": 0
         }
       },
-      "commentCount": 5
+      "commentCount": 6
     },
     {
       "class": "Monk",
@@ -1833,7 +2239,12 @@
           "median": null,
           "sd": null,
           "na": 1,
-          "missing": 27
+          "missing": 31,
+          "invalid": 0,
+          "low": 0,
+          "high": 0,
+          "lowPercent": null,
+          "highPercent": null
         },
         "Gameplay enjoyment": {
           "n": 0,
@@ -1853,7 +2264,12 @@
           "median": null,
           "sd": null,
           "na": 1,
-          "missing": 27
+          "missing": 31,
+          "invalid": 0,
+          "low": 0,
+          "high": 0,
+          "lowPercent": null,
+          "highPercent": null
         },
         "Perceived power level": {
           "n": 0,
@@ -1873,7 +2289,12 @@
           "median": null,
           "sd": null,
           "na": 1,
-          "missing": 27
+          "missing": 31,
+          "invalid": 0,
+          "low": 0,
+          "high": 0,
+          "lowPercent": null,
+          "highPercent": null
         }
       },
       "commentCount": 1
@@ -1900,7 +2321,12 @@
           "median": 9,
           "sd": 0,
           "na": 0,
-          "missing": 27
+          "missing": 31,
+          "invalid": 0,
+          "low": 0,
+          "high": 1,
+          "lowPercent": 0,
+          "highPercent": 100
         },
         "Gameplay enjoyment": {
           "n": 1,
@@ -1920,7 +2346,12 @@
           "median": 9,
           "sd": 0,
           "na": 0,
-          "missing": 27
+          "missing": 31,
+          "invalid": 0,
+          "low": 0,
+          "high": 1,
+          "lowPercent": 0,
+          "highPercent": 100
         },
         "Perceived power level": {
           "n": 1,
@@ -1940,7 +2371,12 @@
           "median": 7,
           "sd": 0,
           "na": 0,
-          "missing": 27
+          "missing": 31,
+          "invalid": 0,
+          "low": 0,
+          "high": 0,
+          "lowPercent": 0,
+          "highPercent": 0
         }
       },
       "commentCount": 1
@@ -1967,7 +2403,12 @@
           "median": null,
           "sd": null,
           "na": 1,
-          "missing": 27
+          "missing": 31,
+          "invalid": 0,
+          "low": 0,
+          "high": 0,
+          "lowPercent": null,
+          "highPercent": null
         },
         "Gameplay enjoyment": {
           "n": 0,
@@ -1987,7 +2428,12 @@
           "median": null,
           "sd": null,
           "na": 1,
-          "missing": 27
+          "missing": 31,
+          "invalid": 0,
+          "low": 0,
+          "high": 0,
+          "lowPercent": null,
+          "highPercent": null
         },
         "Perceived power level": {
           "n": 0,
@@ -2007,7 +2453,12 @@
           "median": null,
           "sd": null,
           "na": 1,
-          "missing": 27
+          "missing": 31,
+          "invalid": 0,
+          "low": 0,
+          "high": 0,
+          "lowPercent": null,
+          "highPercent": null
         }
       },
       "commentCount": 1
@@ -2034,7 +2485,12 @@
           "median": 3,
           "sd": 1.63,
           "na": 6,
-          "missing": 19
+          "missing": 23,
+          "invalid": 0,
+          "low": 2,
+          "high": 0,
+          "lowPercent": 66.67,
+          "highPercent": 0
         },
         "Gameplay enjoyment": {
           "n": 3,
@@ -2054,7 +2510,12 @@
           "median": 3,
           "sd": 1.63,
           "na": 6,
-          "missing": 19
+          "missing": 23,
+          "invalid": 0,
+          "low": 2,
+          "high": 0,
+          "lowPercent": 66.67,
+          "highPercent": 0
         },
         "Perceived power level": {
           "n": 3,
@@ -2074,7 +2535,12 @@
           "median": 1,
           "sd": 0.94,
           "na": 6,
-          "missing": 19
+          "missing": 23,
+          "invalid": 0,
+          "low": 3,
+          "high": 0,
+          "lowPercent": 100,
+          "highPercent": 0
         }
       },
       "commentCount": 2
@@ -2101,7 +2567,12 @@
           "median": 8,
           "sd": 1.59,
           "na": 2,
-          "missing": 19
+          "missing": 23,
+          "invalid": 0,
+          "low": 0,
+          "high": 4,
+          "lowPercent": 0,
+          "highPercent": 57.14
         },
         "Gameplay enjoyment": {
           "n": 7,
@@ -2121,7 +2592,12 @@
           "median": 8,
           "sd": 1.92,
           "na": 2,
-          "missing": 19
+          "missing": 23,
+          "invalid": 0,
+          "low": 1,
+          "high": 4,
+          "lowPercent": 14.29,
+          "highPercent": 57.14
         },
         "Perceived power level": {
           "n": 7,
@@ -2141,7 +2617,12 @@
           "median": 9,
           "sd": 2.1,
           "na": 2,
-          "missing": 19
+          "missing": 23,
+          "invalid": 0,
+          "low": 1,
+          "high": 6,
+          "lowPercent": 14.29,
+          "highPercent": 85.71
         }
       },
       "commentCount": 5
@@ -2168,7 +2649,12 @@
           "median": 8,
           "sd": 1.89,
           "na": 0,
-          "missing": 19
+          "missing": 23,
+          "invalid": 0,
+          "low": 0,
+          "high": 5,
+          "lowPercent": 0,
+          "highPercent": 55.56
         },
         "Gameplay enjoyment": {
           "n": 9,
@@ -2188,7 +2674,12 @@
           "median": 7,
           "sd": 2.3,
           "na": 0,
-          "missing": 19
+          "missing": 23,
+          "invalid": 0,
+          "low": 2,
+          "high": 4,
+          "lowPercent": 22.22,
+          "highPercent": 44.44
         },
         "Perceived power level": {
           "n": 9,
@@ -2208,7 +2699,12 @@
           "median": 9,
           "sd": 0.96,
           "na": 0,
-          "missing": 19
+          "missing": 23,
+          "invalid": 0,
+          "low": 0,
+          "high": 7,
+          "lowPercent": 0,
+          "highPercent": 77.78
         }
       },
       "commentCount": 6
@@ -2235,7 +2731,12 @@
           "median": 1,
           "sd": 0,
           "na": 0,
-          "missing": 27
+          "missing": 31,
+          "invalid": 0,
+          "low": 1,
+          "high": 0,
+          "lowPercent": 100,
+          "highPercent": 0
         },
         "Gameplay enjoyment": {
           "n": 1,
@@ -2255,7 +2756,12 @@
           "median": 1,
           "sd": 0,
           "na": 0,
-          "missing": 27
+          "missing": 31,
+          "invalid": 0,
+          "low": 1,
+          "high": 0,
+          "lowPercent": 100,
+          "highPercent": 0
         },
         "Perceived power level": {
           "n": 1,
@@ -2275,7 +2781,12 @@
           "median": 1,
           "sd": 0,
           "na": 0,
-          "missing": 27
+          "missing": 31,
+          "invalid": 0,
+          "low": 1,
+          "high": 0,
+          "lowPercent": 100,
+          "highPercent": 0
         }
       },
       "commentCount": 0
@@ -2302,7 +2813,12 @@
           "median": 1,
           "sd": 0,
           "na": 0,
-          "missing": 27
+          "missing": 31,
+          "invalid": 0,
+          "low": 1,
+          "high": 0,
+          "lowPercent": 100,
+          "highPercent": 0
         },
         "Gameplay enjoyment": {
           "n": 1,
@@ -2322,7 +2838,12 @@
           "median": 1,
           "sd": 0,
           "na": 0,
-          "missing": 27
+          "missing": 31,
+          "invalid": 0,
+          "low": 1,
+          "high": 0,
+          "lowPercent": 100,
+          "highPercent": 0
         },
         "Perceived power level": {
           "n": 1,
@@ -2342,7 +2863,12 @@
           "median": 1,
           "sd": 0,
           "na": 0,
-          "missing": 27
+          "missing": 31,
+          "invalid": 0,
+          "low": 1,
+          "high": 0,
+          "lowPercent": 100,
+          "highPercent": 0
         }
       },
       "commentCount": 0
@@ -2369,7 +2895,12 @@
           "median": 3,
           "sd": 0,
           "na": 0,
-          "missing": 27
+          "missing": 31,
+          "invalid": 0,
+          "low": 1,
+          "high": 0,
+          "lowPercent": 100,
+          "highPercent": 0
         },
         "Gameplay enjoyment": {
           "n": 1,
@@ -2389,7 +2920,12 @@
           "median": 1,
           "sd": 0,
           "na": 0,
-          "missing": 27
+          "missing": 31,
+          "invalid": 0,
+          "low": 1,
+          "high": 0,
+          "lowPercent": 100,
+          "highPercent": 0
         },
         "Perceived power level": {
           "n": 1,
@@ -2409,108 +2945,175 @@
           "median": 9,
           "sd": 0,
           "na": 0,
-          "missing": 27
+          "missing": 31,
+          "invalid": 0,
+          "low": 0,
+          "high": 1,
+          "lowPercent": 0,
+          "highPercent": 100
         }
       },
       "commentCount": 1
     }
   ],
-  "schemaVersion": 3,
   "general": {
     "hours": {
       "title": "How many hours have you played Azeroth Survivors: Reborn?",
       "counts": {
-        "50–99 hours": 10,
-        "10–49 hours": 8,
+        "50–99 hours": 12,
+        "10–49 hours": 10,
         "100–249 hours": 7,
         "250–500 hours": 2,
         "More than 500 hours": 1
       },
-      "answered": 28
+      "answered": 32
     },
     "difficulty": {
       "title": "What is the highest difficulty you have completed?",
       "counts": {
-        "Mythic": 17,
+        "Mythic": 20,
         "Heroic II": 4,
-        "Heroic V": 6,
+        "Heroic V": 7,
         "Heroic III": 1
       },
-      "answered": 28
+      "answered": 32
     },
     "playstyle": {
       "title": "How do you primarily play the game?",
       "counts": {
-        "Mostly solo": 12,
+        "Mostly solo": 13,
         "Solo and co-op equally": 6,
-        "Exclusively solo": 9,
-        "Mostly co-op": 1
+        "Exclusively solo": 11,
+        "Mostly co-op": 2
       },
-      "answered": 28
+      "answered": 32
     },
     "choice": {
       "title": "What matters most to you when choosing an endgame set?",
       "counts": {
-        "Raw damage and performance": 17,
+        "Raw damage and performance": 20,
         "Survivability": 5,
-        "Unique and creative mechanics": 18,
+        "Unique and creative mechanics": 21,
         "Build flexibility": 6,
-        "Mythic difficulty viability": 9,
+        "Mythic difficulty viability": 11,
         "Class fantasy and visual identity": 15,
-        "Solo viability": 5,
+        "Solo viability": 6,
         "Ease of use": 2,
-        "Co-op viability": 1
+        "Co-op viability": 2
       },
-      "answered": 28
+      "answered": 32
     },
     "tradeoff": {
       "title": "Would you play a less powerful set if its gameplay was significantly more enjoyable?",
       "counts": {
-        "It depends on the power difference": 12,
+        "It depends on the power difference": 15,
         "Probably yes": 7,
         "Probably not": 2,
-        "Definitely yes": 7
+        "Definitely yes": 8
       },
-      "answered": 28
+      "answered": 32
     },
     "balance": {
       "title": "How balanced do you think endgame sets are against each other?",
       "counts": {
         "Some noticeable balance issues": 7,
         "Major balance differences": 6,
-        "A few sets are significantly stronger than the others": 10,
-        "Not enough experience to judge": 4,
-        "Mostly balanced": 1
+        "A few sets are significantly stronger than the others": 12,
+        "Not enough experience to judge": 5,
+        "Mostly balanced": 1,
+        "Very well balanced": 1
       },
-      "answered": 28
+      "answered": 32
     },
     "mythic": {
       "title": "How viable do you think endgame sets are in Mythic difficulty?",
       "counts": {
-        "Most endgame sets are viable": 8,
-        "Not enough experience with Mythic difficulty": 11,
+        "Most endgame sets are viable": 9,
+        "Not enough experience with Mythic difficulty": 12,
         "Only a few endgame sets are viable": 4,
-        "Several endgame sets are viable": 5
+        "Several endgame sets are viable": 7
       },
-      "answered": 28
+      "answered": 32
     },
     "priorities": {
       "title": "What should be the priority for future endgame set updates?",
       "counts": {
-        "Improve weaker sets": 21,
-        "Rework uninteresting mechanics": 21,
-        "More unique gameplay mechanics": 18,
-        "More build diversity": 19,
-        "Improve existing sets before adding new ones": 14,
-        "More spell and talent synergies": 18,
-        "Improve Mythic difficulty viability": 7,
+        "Improve weaker sets": 23,
+        "Rework uninteresting mechanics": 24,
+        "More unique gameplay mechanics": 20,
+        "More build diversity": 20,
+        "Improve existing sets before adding new ones": 16,
+        "More spell and talent synergies": 22,
+        "Improve Mythic difficulty viability": 8,
         "More defensive and support-oriented sets": 3,
-        "Improve solo and co-op balance": 4,
+        "Improve solo and co-op balance": 5,
         "Keep the current direction": 2,
         "Reduce the power of overperforming sets": 3
       },
-      "answered": 28
+      "answered": 32
     }
   },
-  "generalCommentCount": 10
+  "generalCommentCount": 12,
+  "classExperience": {
+    "Warrior": {
+      "yes": 0,
+      "no": 0,
+      "unanswered": 32
+    },
+    "Paladin": {
+      "yes": 0,
+      "no": 0,
+      "unanswered": 32
+    },
+    "Hunter": {
+      "yes": 0,
+      "no": 0,
+      "unanswered": 32
+    },
+    "Rogue": {
+      "yes": 0,
+      "no": 0,
+      "unanswered": 32
+    },
+    "Priest": {
+      "yes": 0,
+      "no": 0,
+      "unanswered": 32
+    },
+    "Death Knight": {
+      "yes": 0,
+      "no": 0,
+      "unanswered": 32
+    },
+    "Shaman": {
+      "yes": 0,
+      "no": 0,
+      "unanswered": 32
+    },
+    "Mage": {
+      "yes": 0,
+      "no": 0,
+      "unanswered": 32
+    },
+    "Warlock": {
+      "yes": 0,
+      "no": 0,
+      "unanswered": 32
+    },
+    "Monk": {
+      "yes": 0,
+      "no": 0,
+      "unanswered": 32
+    },
+    "Druid": {
+      "yes": 0,
+      "no": 0,
+      "unanswered": 32
+    },
+    "Demon Hunter": {
+      "yes": 0,
+      "no": 0,
+      "unanswered": 32
+    }
+  }
 }
