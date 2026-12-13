@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "respondents": 34,
-  "ratingsSnapshot": "2026-12-12T17:24:54.814Z",
+  "respondents": 35,
+  "ratingsSnapshot": "2026-12-13T14:50:52.401Z",
   "method": "Manual thematic review. Only recurring themes supported by at least three response cells are published; counts are qualitative coding estimates, themes may overlap. No original comments are included.",
   "sets": [
     {
@@ -336,22 +336,22 @@
     {
       "class": "Demon Hunter",
       "tier": "Exotic",
-      "commentCount": 0,
-      "substantiveCount": 0,
+      "commentCount": 1,
+      "substantiveCount": 1,
       "themes": []
     },
     {
       "class": "Demon Hunter",
       "tier": "Mythic",
-      "commentCount": 0,
-      "substantiveCount": 0,
+      "commentCount": 1,
+      "substantiveCount": 1,
       "themes": []
     },
     {
       "class": "Demon Hunter",
       "tier": "Elementium",
-      "commentCount": 1,
-      "substantiveCount": 1,
+      "commentCount": 2,
+      "substantiveCount": 2,
       "themes": []
     }
   ]
