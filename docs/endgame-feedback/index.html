@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ASR | Endgame Set Feedback</title>
+  <style>
+    :root{color-scheme:dark;--background:#10141d;--panel:#1b2230;--line:#343d4e;--gold:#e5c58c;--text:#e8eaf0;--muted:#b9c5d6}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--background);color:var(--text);font:16px/1.6 system-ui,sans-serif}
+    nav{background:#171d29;border-bottom:1px solid var(--line)}
+    nav>div,main{max-width:1200px;margin:auto;padding:20px 24px}
+    nav>div,.links{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
+    a{color:var(--gold)}a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+    main{padding-block:42px 64px}
+    h1{font-size:clamp(34px,6vw,60px);line-height:1.12;color:var(--gold);margin:0}
+    h2{margin:0;font-size:21px}h3{margin:0;font-size:16px}
+    p{margin:8px 0;color:var(--muted)}
+    .counts[hidden]{display:none}
+    .counts{display:flex;gap:10px 24px;flex-wrap:wrap;margin:24px 0 8px;padding:0;list-style:none}
+    .counts strong{color:var(--gold)}
+    .filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:16px;margin-top:28px}
+    label{display:grid;gap:4px;font-weight:600}
+    select,input{width:100%;margin:0;padding:9px 10px;color:var(--text);background:var(--panel);border:1px solid #57657a;border-radius:6px;font:inherit}
+    .check{display:flex;gap:8px;align-items:center;margin-top:12px}
+    .check input{width:auto;accent-color:var(--gold)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+    article{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:18px;overflow-wrap:anywhere}
+    article p{font-size:14px}
+    .themes{padding:0;list-style:none;margin:12px 0 0}
+    .themes li{border-top:1px solid var(--line);padding-top:10px;margin-top:10px}
+    .mentions{font-size:13px;color:var(--gold)}
+    #results{min-height:1.6em;margin:20px 0 10px}
+  </style>
+</head>
+<body>
+  <nav aria-label="Survey navigation"><div>
+    <a href="../survey-hub/">Survey Hub</a>
+    <a href="../endgame-survey/">Endgame ratings</a>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSe3yYACnmFlT7lpsOa-Yyajw-NWpNy8uxIOj1xpHMy7m1Nfzg/viewform">Take the survey</a>
+  </div></nav>
+  <main>
+    <h1>Endgame Set Feedback</h1>
+    <p>Explore what players like and what they would change about Exotic, Mythic and Elementium sets.</p>
+    <ul class="counts" id="counts" hidden></ul>
+    <p id="review-status" role="status">Loading feedback…</p>
+    <p>Public themes summarize at least three supporting comments. Counts are approximate and themes can overlap.</p>
+    <section id="explorer" hidden aria-label="Set feedback explorer">
+      <div class="filters">
+        <label>Class <select id="class"><option value="">All classes</option></select></label>
+        <label>Tier <select id="tier"><option value="">All tiers</option></select></label>
+        <label>Search feedback <input id="query" type="search" placeholder="Set, theme or issue"></label>
+      </div>
+      <label class="check"><input id="reviewed-only" type="checkbox" checked> Sets with published themes only</label>
+      <p id="results" role="status"></p>
+      <div class="grid" id="cards"></div>
+    </section>
+    <noscript><p>Enable JavaScript to browse set feedback.</p></noscript>
+  </main>
+  <script>
+    const byId = id => document.getElementById(id);
+    const key = set => set.class + '|' + set.tier;
+    let sets = [];
+    let reviewIsCurrent = false;
+
+    function element(tag, value, className) {
+      const node = document.createElement(tag);
+      if (value !== undefined) node.textContent = value;
+      if (className) node.className = className;
+      return node;
+    }
+
+    function validCount(value) {
+      return Number.isInteger(value) && value >= 0;
+    }
+
+    function validSet(set) {
+      return typeof set?.class === 'string' && typeof set.tier === 'string' &&
+        validCount(set.commentCount);
+    }
+
+    function approvedReviews(review, snapshot) {
+      const reviewTime = Date.parse(review?.ratingsSnapshot);
+      if (review?.schemaVersion !== 1 || !validCount(review.respondents) ||
+          review.respondents > snapshot.respondents || !Number.isFinite(reviewTime) ||
+          reviewTime > Date.parse(snapshot.updatedAt) || !Array.isArray(review.sets) ||
+          review.sets.length !== snapshot.sets.length) return new Map();
+
+      const reviews = new Map();
+      for (const set of review.sets) {
+        if (!validSet(set) || set.commentCount > review.respondents ||
+            !validCount(set.substantiveCount) || set.substantiveCount > set.commentCount ||
+            !Array.isArray(set.themes) || !set.themes.every(theme =>
+              typeof theme?.label === 'string' && typeof theme.review === 'string' &&
+              Number.isInteger(theme.mentions) && theme.mentions >= 3 &&
+              theme.mentions <= set.substantiveCount)) return new Map();
+        reviews.set(key(set), set);
+      }
+      return snapshot.sets.every(set => reviews.has(key(set))) ? reviews : new Map();
+    }
+
+    function card(set) {
+      const article = element('article');
+      const themes = set.review?.themes ?? [];
+      article.append(element('h2', set.class + ' · ' + set.tier));
+      const summary = set.commentCount + ' written ' + (set.commentCount === 1 ? 'entry' : 'entries');
+      const reviewed = reviewIsCurrent ? ' · ' + set.review.substantiveCount + ' substantive' : '';
+      article.append(element('p', summary + reviewed));
+      if (!themes.length) {
+        article.append(element('p', 'No recurring theme has been published for this set.'));
+        return article;
+      }
+      const list = element('ul', undefined, 'themes');
+      for (const theme of themes) {
+        const item = element('li');
+        item.append(element('h3', theme.label),
+          element('span', 'Approx. ' + theme.mentions + ' mentions', 'mentions'),
+          element('p', theme.review));
+        list.append(item);
+      }
+      article.append(list);
+      return article;
+    }
+
+    function render() {
+      const selectedClass = byId('class').value;
+      const selectedTier = byId('tier').value;
+      const query = byId('query').value.trim().toLowerCase();
+      const reviewsOnly = byId('reviewed-only').checked;
+      const filtered = sets.filter(set => {
+        if (selectedClass && set.class !== selectedClass || selectedTier && set.tier !== selectedTier) return false;
+        const themes = set.review?.themes ?? [];
+        if (reviewsOnly && !themes.length) return false;
+        return [set.class, set.tier, set.class + ' ' + set.tier, ...themes.flatMap(theme => [theme.label, theme.review])]
+          .some(value => value.toLowerCase().includes(query));
+      });
+      byId('results').textContent = filtered.length ? 'Showing ' + filtered.length + ' of ' + sets.length + ' sets.' :
+        'No sets match these filters.';
+      byId('cards').replaceChildren(...filtered.map(card));
+    }
+
+    async function readData(file) {
+      const response = await fetch('../endgame-survey/' + file, { cache: 'no-store' });
+      if (!response.ok) throw new Error('Unable to load public snapshot.');
+      return response.json();
+    }
+
+    async function load() {
+      const [snapshot, review] = await Promise.all([readData('data.json'), readData('feedback.json').catch(() => null)]);
+      if (!validCount(snapshot?.respondents) || !Number.isFinite(Date.parse(snapshot.updatedAt)) ||
+          !Array.isArray(snapshot.sets) || !snapshot.sets.every(validSet) ||
+          new Set(snapshot.sets.map(key)).size !== snapshot.sets.length) throw new Error('Invalid public snapshot.');
+
+      let reviews = approvedReviews(review, snapshot);
+      reviewIsCurrent = reviews.size > 0 && review.respondents === snapshot.respondents &&
+        review.ratingsSnapshot === snapshot.updatedAt &&
+        snapshot.sets.every(set => reviews.get(key(set)).commentCount === set.commentCount);
+      if (!reviewIsCurrent && Date.parse(review?.ratingsSnapshot) >= Date.parse(snapshot.updatedAt)) reviews = new Map();
+      sets = snapshot.sets.map(set => ({ ...set, review: reviews.get(key(set)) }));
+      byId('class').append(...[...new Set(sets.map(set => set.class))].map(name => new Option(name, name)));
+      byId('tier').append(...[...new Set(sets.map(set => set.tier))].map(name => new Option(name, name)));
+      const counts = [
+        [snapshot.respondents, 'survey responses'],
+        [sets.reduce((sum, set) => sum + set.commentCount, 0), 'set comments'],
+        [validCount(snapshot.generalCommentCount) ? snapshot.generalCommentCount : 0, 'general comments']
+      ];
+      if (reviews.size) counts.push([sets.reduce((sum, set) => sum + set.review.themes.length, 0), 'published themes']);
+      for (const [value, label] of counts) {
+        const item = element('li');
+        item.append(element('strong', value), ' ' + label);
+        byId('counts').append(item);
+      }
+      byId('counts').hidden = false;
+      const status = byId('review-status');
+      if (reviewIsCurrent) {
+        status.textContent = 'Qualitative review covers all ' + snapshot.respondents + ' responses in this snapshot.';
+      } else if (reviews.size) {
+        const date = new Date(review.ratingsSnapshot).toLocaleDateString('en-GB', { timeZone: 'Europe/Paris' });
+        status.textContent = 'Showing the review of ' + review.respondents + ' responses (' + date + ', Paris). The latest counts include responses awaiting review.';
+      } else {
+        status.textContent = 'Written entry counts are available. The qualitative review is pending or unavailable.';
+        byId('reviewed-only').checked = false;
+      }
+      byId('explorer').hidden = false;
+      render();
+    }
+
+    for (const id of ['class', 'tier', 'query', 'reviewed-only']) byId(id).addEventListener('input', render);
+    load().catch(() => { byId('review-status').textContent = 'Feedback is temporarily unavailable. Please try again later.'; });
+  </script>
+</body>
+</html>
