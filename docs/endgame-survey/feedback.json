@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "respondents": 34,
+  "ratingsSnapshot": "2026-12-12T17:24:54.814Z",
+  "method": "Manual thematic review. Only recurring themes supported by at least three response cells are published; counts are qualitative coding estimates, themes may overlap. No original comments are included.",
+  "sets": [
+    {
+      "class": "Warrior",
+      "tier": "Exotic",
+      "commentCount": 2,
+      "substantiveCount": 2,
+      "themes": []
+    },
+    {
+      "class": "Warrior",
+      "tier": "Mythic",
+      "commentCount": 0,
+      "substantiveCount": 0,
+      "themes": []
+    },
+    {
+      "class": "Warrior",
+      "tier": "Elementium",
+      "commentCount": 1,
+      "substantiveCount": 1,
+      "themes": []
+    },
+    {
+      "class": "Paladin",
+      "tier": "Exotic",
+      "commentCount": 3,
+      "substantiveCount": 2,
+      "themes": []
+    },
+    {
+      "class": "Paladin",
+      "tier": "Mythic",
+      "commentCount": 2,
+      "substantiveCount": 1,
+      "themes": []
+    },
+    {
+      "class": "Paladin",
+      "tier": "Elementium",
+      "commentCount": 4,
+      "substantiveCount": 4,
+      "themes": [
+        {
+          "label": "Set bonus synergy and build diversity",
+          "mentions": 3,
+          "review": "Review whether all set bonuses and talent paths provide meaningful incentives."
+        }
+      ]
+    },
+    {
+      "class": "Hunter",
+      "tier": "Exotic",
+      "commentCount": 4,
+      "substantiveCount": 4,
+      "themes": [
+        {
+          "label": "Excessive damage and low challenge",
+          "mentions": 4,
+          "review": "Investigate damage tuning and difficulty progression."
+        },
+        {
+          "label": "Starting skill dependency",
+          "mentions": 3,
+          "review": "Review access to the core trap combination alongside balance changes."
+        }
+      ]
+    },
+    {
+      "class": "Hunter",
+      "tier": "Mythic",
+      "commentCount": 1,
+      "substantiveCount": 0,
+      "themes": []
+    },
+    {
+      "class": "Hunter",
+      "tier": "Elementium",
+      "commentCount": 2,
+      "substantiveCount": 2,
+      "themes": []
+    },
+    {
+      "class": "Rogue",
+      "tier": "Exotic",
+      "commentCount": 2,
+      "substantiveCount": 0,
+      "themes": []
+    },
+    {
+      "class": "Rogue",
+      "tier": "Mythic",
+      "commentCount": 4,
+      "substantiveCount": 4,
+      "themes": [
+        {
+          "label": "Strong damage but limited melee effectiveness",
+          "mentions": 3,
+          "review": "Test melee clear speed and bonus reliability across encounter types."
+        }
+      ]
+    },
+    {
+      "class": "Rogue",
+      "tier": "Elementium",
+      "commentCount": 6,
+      "substantiveCount": 6,
+      "themes": [
+        {
+          "label": "Risk-reward gameplay is appealing",
+          "mentions": 4,
+          "review": "Preserve the distinctive risk-reward identity."
+        },
+        {
+          "label": "Survivability and low-health risk",
+          "mentions": 5,
+          "review": "Review defensive reliability and risk compensation at higher difficulties."
+        }
+      ]
+    },
+    {
+      "class": "Priest",
+      "tier": "Exotic",
+      "commentCount": 3,
+      "substantiveCount": 2,
+      "themes": []
+    },
+    {
+      "class": "Priest",
+      "tier": "Mythic",
+      "commentCount": 3,
+      "substantiveCount": 2,
+      "themes": []
+    },
+    {
+      "class": "Priest",
+      "tier": "Elementium",
+      "commentCount": 8,
+      "substantiveCount": 8,
+      "themes": [
+        {
+          "label": "Mind Sear and maximum-health damage interactions",
+          "mentions": 5,
+          "review": "Investigate scaling and the relative contribution of competing spells."
+        }
+      ]
+    },
+    {
+      "class": "Death Knight",
+      "tier": "Exotic",
+      "commentCount": 7,
+      "substantiveCount": 7,
+      "themes": [
+        {
+          "label": "Disease and ghoul gameplay identity",
+          "mentions": 5,
+          "review": "Preserve the disease-oriented gameplay loop."
+        },
+        {
+          "label": "Clear speed and dependency on enemy deaths or range",
+          "mentions": 5,
+          "review": "Test disease propagation, range and clear consistency."
+        }
+      ]
+    },
+    {
+      "class": "Death Knight",
+      "tier": "Mythic",
+      "commentCount": 5,
+      "substantiveCount": 2,
+      "themes": []
+    },
+    {
+      "class": "Death Knight",
+      "tier": "Elementium",
+      "commentCount": 4,
+      "substantiveCount": 4,
+      "themes": [
+        {
+          "label": "Enjoyable gameplay identity",
+          "mentions": 4,
+          "review": "Preserve the core gameplay loop."
+        },
+        {
+          "label": "Damage scaling or boss burst limitations",
+          "mentions": 3,
+          "review": "Review late-game scaling and single-target performance."
+        }
+      ]
+    },
+    {
+      "class": "Shaman",
+      "tier": "Exotic",
+      "commentCount": 3,
+      "substantiveCount": 3,
+      "themes": []
+    },
+    {
+      "class": "Shaman",
+      "tier": "Mythic",
+      "commentCount": 1,
+      "substantiveCount": 0,
+      "themes": []
+    },
+    {
+      "class": "Shaman",
+      "tier": "Elementium",
+      "commentCount": 2,
+      "substantiveCount": 1,
+      "themes": []
+    },
+    {
+      "class": "Mage",
+      "tier": "Exotic",
+      "commentCount": 5,
+      "substantiveCount": 4,
+      "themes": [
+        {
+          "label": "Weak competitive damage or alternative builds outperforming the set",
+          "mentions": 3,
+          "review": "Compare damage and ramp-up against alternative builds."
+        }
+      ]
+    },
+    {
+      "class": "Mage",
+      "tier": "Mythic",
+      "commentCount": 5,
+      "substantiveCount": 3,
+      "themes": []
+    },
+    {
+      "class": "Mage",
+      "tier": "Elementium",
+      "commentCount": 8,
+      "substantiveCount": 7,
+      "themes": [
+        {
+          "label": "Gameplay satisfaction and bonus impact",
+          "mentions": 4,
+          "review": "Review whether the set changes gameplay in a satisfying way."
+        }
+      ]
+    },
+    {
+      "class": "Warlock",
+      "tier": "Exotic",
+      "commentCount": 4,
+      "substantiveCount": 4,
+      "themes": [
+        {
+          "label": "Insufficient power or impact",
+          "mentions": 4,
+          "review": "Review damage-over-time effectiveness and the value of set bonuses."
+        }
+      ]
+    },
+    {
+      "class": "Warlock",
+      "tier": "Mythic",
+      "commentCount": 3,
+      "substantiveCount": 1,
+      "themes": []
+    },
+    {
+      "class": "Warlock",
+      "tier": "Elementium",
+      "commentCount": 6,
+      "substantiveCount": 5,
+      "themes": [
+        {
+          "label": "Limited mechanical impact or interaction issues",
+          "mentions": 4,
+          "review": "Test bonus interactions and whether they materially change gameplay."
+        }
+      ]
+    },
+    {
+      "class": "Monk",
+      "tier": "Exotic",
+      "commentCount": 1,
+      "substantiveCount": 0,
+      "themes": []
+    },
+    {
+      "class": "Monk",
+      "tier": "Mythic",
+      "commentCount": 1,
+      "substantiveCount": 1,
+      "themes": []
+    },
+    {
+      "class": "Monk",
+      "tier": "Elementium",
+      "commentCount": 1,
+      "substantiveCount": 0,
+      "themes": []
+    },
+    {
+      "class": "Druid",
+      "tier": "Exotic",
+      "commentCount": 2,
+      "substantiveCount": 0,
+      "themes": []
+    },
+    {
+      "class": "Druid",
+      "tier": "Mythic",
+      "commentCount": 5,
+      "substantiveCount": 5,
+      "themes": [
+        {
+          "label": "Support spell conversion and set identity",
+          "mentions": 3,
+          "review": "Preserve the distinctive support-to-damage conversion."
+        }
+      ]
+    },
+    {
+      "class": "Druid",
+      "tier": "Elementium",
+      "commentCount": 6,
+      "substantiveCount": 6,
+      "themes": [
+        {
+          "label": "Positive response to empowered summons or spell synergy",
+          "mentions": 4,
+          "review": "Preserve summon conversion and core spell synergy."
+        }
+      ]
+    },
+    {
+      "class": "Demon Hunter",
+      "tier": "Exotic",
+      "commentCount": 0,
+      "substantiveCount": 0,
+      "themes": []
+    },
+    {
+      "class": "Demon Hunter",
+      "tier": "Mythic",
+      "commentCount": 0,
+      "substantiveCount": 0,
+      "themes": []
+    },
+    {
+      "class": "Demon Hunter",
+      "tier": "Elementium",
+      "commentCount": 1,
+      "substantiveCount": 1,
+      "themes": []
+    }
+  ]
+}
