@@ -1,15 +1,15 @@
 {
   "schemaVersion": 3,
-  "respondents": 38,
-  "updatedAt": "2026-12-15T23:24:55.874Z",
+  "respondents": 39,
+  "updatedAt": "2026-12-18T23:24:53.016Z",
   "sets": [
     {
       "class": "Warrior",
       "tier": "Exotic",
       "ratings": {
         "Overall appreciation": {
-          "n": 6,
-          "mean": 5.33,
+          "n": 7,
+          "mean": 5.71,
           "distribution": [
             0,
             0,
@@ -18,72 +18,72 @@
             1,
             1,
             1,
-            1,
+            2,
             0,
             0
           ],
-          "median": 5.5,
-          "sd": 1.89,
+          "median": 6,
+          "sd": 1.98,
           "na": 1,
           "missing": 31,
           "invalid": 0,
           "low": 2,
-          "high": 1,
-          "lowPercent": 33.33,
-          "highPercent": 16.67
+          "high": 2,
+          "lowPercent": 28.57,
+          "highPercent": 28.57
         },
         "Gameplay enjoyment": {
-          "n": 6,
-          "mean": 5,
+          "n": 7,
+          "mean": 5.43,
           "distribution": [
             1,
             1,
             0,
             1,
-            0,
-            1,
-            0,
-            1,
-            1,
-            0
-          ],
-          "median": 5,
-          "sd": 2.94,
-          "na": 1,
-          "missing": 31,
-          "invalid": 0,
-          "low": 3,
-          "high": 2,
-          "lowPercent": 50,
-          "highPercent": 33.33
-        },
-        "Perceived power level": {
-          "n": 6,
-          "mean": 6.67,
-          "distribution": [
-            0,
-            0,
             0,
             1,
             0,
             2,
+            1,
+            0
+          ],
+          "median": 6,
+          "sd": 2.92,
+          "na": 1,
+          "missing": 31,
+          "invalid": 0,
+          "low": 3,
+          "high": 3,
+          "lowPercent": 42.86,
+          "highPercent": 42.86
+        },
+        "Perceived power level": {
+          "n": 7,
+          "mean": 6.57,
+          "distribution": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            3,
             0,
             3,
             0,
             0
           ],
-          "median": 7,
-          "sd": 1.49,
+          "median": 6,
+          "sd": 1.4,
           "na": 1,
           "missing": 31,
           "invalid": 0,
           "low": 1,
           "high": 3,
-          "lowPercent": 16.67,
-          "highPercent": 50
+          "lowPercent": 14.29,
+          "highPercent": 42.86
         }
       },
-      "commentCount": 2
+      "commentCount": 3
     },
     {
       "class": "Warrior",
@@ -106,7 +106,7 @@
           ],
           "median": 3.5,
           "sd": 1.8,
-          "na": 3,
+          "na": 4,
           "missing": 31,
           "invalid": 0,
           "low": 3,
@@ -131,7 +131,7 @@
           ],
           "median": 4,
           "sd": 2.73,
-          "na": 2,
+          "na": 3,
           "missing": 31,
           "invalid": 0,
           "low": 3,
@@ -156,7 +156,7 @@
           ],
           "median": 5.5,
           "sd": 0.83,
-          "na": 3,
+          "na": 4,
           "missing": 31,
           "invalid": 0,
           "low": 1,
@@ -165,17 +165,17 @@
           "highPercent": 0
         }
       },
-      "commentCount": 0
+      "commentCount": 1
     },
     {
       "class": "Warrior",
       "tier": "Elementium",
       "ratings": {
         "Overall appreciation": {
-          "n": 6,
-          "mean": 4.67,
+          "n": 7,
+          "mean": 4.14,
           "distribution": [
-            1,
+            2,
             0,
             1,
             0,
@@ -186,14 +186,14 @@
             0,
             0
           ],
-          "median": 5.5,
-          "sd": 2.05,
+          "median": 5,
+          "sd": 2.29,
           "na": 1,
           "missing": 31,
           "invalid": 0,
-          "low": 2,
+          "low": 3,
           "high": 0,
-          "lowPercent": 33.33,
+          "lowPercent": 42.86,
           "highPercent": 0
         },
         "Gameplay enjoyment": {
@@ -213,7 +213,7 @@
           ],
           "median": 5,
           "sd": 2.37,
-          "na": 0,
+          "na": 1,
           "missing": 31,
           "invalid": 0,
           "low": 3,
@@ -238,7 +238,7 @@
           ],
           "median": 4.5,
           "sd": 2.13,
-          "na": 1,
+          "na": 2,
           "missing": 31,
           "invalid": 0,
           "low": 3,
@@ -247,15 +247,15 @@
           "highPercent": 16.67
         }
       },
-      "commentCount": 1
+      "commentCount": 2
     },
     {
       "class": "Paladin",
       "tier": "Exotic",
       "ratings": {
         "Overall appreciation": {
-          "n": 6,
-          "mean": 5.67,
+          "n": 7,
+          "mean": 6,
           "distribution": [
             0,
             1,
@@ -264,48 +264,48 @@
             0,
             0,
             1,
-            1,
+            2,
             0,
             1
           ],
-          "median": 5.5,
-          "sd": 2.87,
+          "median": 7,
+          "sd": 2.78,
           "na": 3,
           "missing": 29,
           "invalid": 0,
           "low": 3,
-          "high": 2,
-          "lowPercent": 50,
-          "highPercent": 33.33
+          "high": 3,
+          "lowPercent": 42.86,
+          "highPercent": 42.86
         },
         "Gameplay enjoyment": {
-          "n": 6,
-          "mean": 3.83,
+          "n": 7,
+          "mean": 4,
           "distribution": [
             2,
             0,
             1,
             0,
-            1,
+            2,
             1,
             1,
             0,
             0,
             0
           ],
-          "median": 4,
-          "sd": 2.34,
+          "median": 5,
+          "sd": 2.2,
           "na": 3,
           "missing": 29,
           "invalid": 0,
           "low": 3,
           "high": 0,
-          "lowPercent": 50,
+          "lowPercent": 42.86,
           "highPercent": 0
         },
         "Perceived power level": {
-          "n": 6,
-          "mean": 3.5,
+          "n": 7,
+          "mean": 4.29,
           "distribution": [
             2,
             2,
@@ -315,21 +315,21 @@
             0,
             1,
             1,
-            0,
+            1,
             0
           ],
           "median": 2,
-          "sd": 2.87,
+          "sd": 3.28,
           "na": 3,
           "missing": 29,
           "invalid": 0,
           "low": 4,
-          "high": 1,
-          "lowPercent": 66.67,
-          "highPercent": 16.67
+          "high": 2,
+          "lowPercent": 57.14,
+          "highPercent": 28.57
         }
       },
-      "commentCount": 3
+      "commentCount": 4
     },
     {
       "class": "Paladin",
@@ -352,7 +352,7 @@
           ],
           "median": 5,
           "sd": 2.28,
-          "na": 5,
+          "na": 6,
           "missing": 29,
           "invalid": 0,
           "low": 2,
@@ -377,7 +377,7 @@
           ],
           "median": 4.5,
           "sd": 2.77,
-          "na": 5,
+          "na": 6,
           "missing": 29,
           "invalid": 0,
           "low": 2,
@@ -402,7 +402,7 @@
           ],
           "median": 3.5,
           "sd": 1.64,
-          "na": 5,
+          "na": 6,
           "missing": 29,
           "invalid": 0,
           "low": 3,
@@ -411,15 +411,15 @@
           "highPercent": 0
         }
       },
-      "commentCount": 2
+      "commentCount": 3
     },
     {
       "class": "Paladin",
       "tier": "Elementium",
       "ratings": {
         "Overall appreciation": {
-          "n": 7,
-          "mean": 7.14,
+          "n": 8,
+          "mean": 7.25,
           "distribution": [
             0,
             1,
@@ -428,22 +428,22 @@
             0,
             0,
             1,
-            4,
+            5,
             1,
             0
           ],
           "median": 8,
-          "sd": 2.17,
+          "sd": 2.05,
           "na": 2,
           "missing": 29,
           "invalid": 0,
           "low": 1,
-          "high": 5,
-          "lowPercent": 14.29,
-          "highPercent": 71.43
+          "high": 6,
+          "lowPercent": 12.5,
+          "highPercent": 75
         },
         "Gameplay enjoyment": {
-          "n": 7,
+          "n": 8,
           "mean": 7,
           "distribution": [
             0,
@@ -452,24 +452,24 @@
             0,
             0,
             1,
-            1,
+            2,
             3,
             0,
             1
           ],
-          "median": 8,
-          "sd": 2.33,
+          "median": 7.5,
+          "sd": 2.18,
           "na": 2,
           "missing": 29,
           "invalid": 0,
           "low": 1,
           "high": 4,
-          "lowPercent": 14.29,
-          "highPercent": 57.14
+          "lowPercent": 12.5,
+          "highPercent": 50
         },
         "Perceived power level": {
-          "n": 7,
-          "mean": 6.86,
+          "n": 8,
+          "mean": 6.88,
           "distribution": [
             0,
             0,
@@ -477,31 +477,31 @@
             0,
             0,
             2,
-            2,
+            3,
             0,
             1,
             1
           ],
           "median": 7,
-          "sd": 2.1,
+          "sd": 1.96,
           "na": 2,
           "missing": 29,
           "invalid": 0,
           "low": 1,
           "high": 2,
-          "lowPercent": 14.29,
-          "highPercent": 28.57
+          "lowPercent": 12.5,
+          "highPercent": 25
         }
       },
-      "commentCount": 5
+      "commentCount": 6
     },
     {
       "class": "Hunter",
       "tier": "Exotic",
       "ratings": {
         "Overall appreciation": {
-          "n": 8,
-          "mean": 5,
+          "n": 9,
+          "mean": 5.56,
           "distribution": [
             2,
             0,
@@ -512,21 +512,21 @@
             1,
             2,
             0,
-            0
+            1
           ],
-          "median": 5.5,
-          "sd": 2.65,
+          "median": 6,
+          "sd": 2.95,
           "na": 1,
           "missing": 29,
           "invalid": 0,
           "low": 3,
-          "high": 2,
-          "lowPercent": 37.5,
-          "highPercent": 25
+          "high": 3,
+          "lowPercent": 33.33,
+          "highPercent": 33.33
         },
         "Gameplay enjoyment": {
-          "n": 8,
-          "mean": 4.63,
+          "n": 9,
+          "mean": 5,
           "distribution": [
             1,
             1,
@@ -535,23 +535,23 @@
             1,
             0,
             2,
-            1,
+            2,
             0,
             0
           ],
-          "median": 4.5,
-          "sd": 2.39,
+          "median": 5,
+          "sd": 2.49,
           "na": 1,
           "missing": 29,
           "invalid": 0,
           "low": 4,
-          "high": 1,
-          "lowPercent": 50,
-          "highPercent": 12.5
+          "high": 2,
+          "lowPercent": 44.44,
+          "highPercent": 22.22
         },
         "Perceived power level": {
-          "n": 8,
-          "mean": 7.63,
+          "n": 9,
+          "mean": 7.56,
           "distribution": [
             1,
             0,
@@ -559,23 +559,23 @@
             1,
             0,
             1,
-            0,
+            1,
             0,
             0,
             5
           ],
           "median": 10,
-          "sd": 3.31,
+          "sd": 3.13,
           "na": 1,
           "missing": 29,
           "invalid": 0,
           "low": 2,
           "high": 5,
-          "lowPercent": 25,
-          "highPercent": 62.5
+          "lowPercent": 22.22,
+          "highPercent": 55.56
         }
       },
-      "commentCount": 5
+      "commentCount": 6
     },
     {
       "class": "Hunter",
@@ -598,7 +598,7 @@
           ],
           "median": 3,
           "sd": 3.56,
-          "na": 6,
+          "na": 7,
           "missing": 29,
           "invalid": 0,
           "low": 2,
@@ -623,7 +623,7 @@
           ],
           "median": 6,
           "sd": 1.89,
-          "na": 6,
+          "na": 7,
           "missing": 29,
           "invalid": 0,
           "low": 1,
@@ -648,7 +648,7 @@
           ],
           "median": 1.5,
           "sd": 3.77,
-          "na": 5,
+          "na": 6,
           "missing": 29,
           "invalid": 0,
           "low": 3,
@@ -657,21 +657,21 @@
           "highPercent": 25
         }
       },
-      "commentCount": 1
+      "commentCount": 2
     },
     {
       "class": "Hunter",
       "tier": "Elementium",
       "ratings": {
         "Overall appreciation": {
-          "n": 7,
-          "mean": 6.86,
+          "n": 8,
+          "mean": 6.63,
           "distribution": [
             1,
             0,
             0,
             0,
-            0,
+            1,
             1,
             2,
             1,
@@ -679,24 +679,24 @@
             1
           ],
           "median": 7,
-          "sd": 2.7,
+          "sd": 2.6,
           "na": 2,
           "missing": 29,
           "invalid": 0,
           "low": 1,
           "high": 3,
-          "lowPercent": 14.29,
-          "highPercent": 42.86
+          "lowPercent": 12.5,
+          "highPercent": 37.5
         },
         "Gameplay enjoyment": {
-          "n": 7,
-          "mean": 7.43,
+          "n": 8,
+          "mean": 7.13,
           "distribution": [
             0,
             1,
             0,
             0,
-            0,
+            1,
             0,
             1,
             3,
@@ -704,18 +704,18 @@
             1
           ],
           "median": 8,
-          "sd": 2.38,
+          "sd": 2.37,
           "na": 2,
           "missing": 29,
           "invalid": 0,
           "low": 1,
           "high": 5,
-          "lowPercent": 14.29,
-          "highPercent": 71.43
+          "lowPercent": 12.5,
+          "highPercent": 62.5
         },
         "Perceived power level": {
-          "n": 7,
-          "mean": 5.43,
+          "n": 8,
+          "mean": 5.63,
           "distribution": [
             2,
             0,
@@ -723,23 +723,23 @@
             0,
             1,
             0,
-            2,
+            3,
             1,
             1,
             0
           ],
           "median": 7,
-          "sd": 3.02,
+          "sd": 2.87,
           "na": 2,
           "missing": 29,
           "invalid": 0,
           "low": 2,
           "high": 2,
-          "lowPercent": 28.57,
-          "highPercent": 28.57
+          "lowPercent": 25,
+          "highPercent": 25
         }
       },
-      "commentCount": 3
+      "commentCount": 4
     },
     {
       "class": "Rogue",
@@ -763,7 +763,7 @@
           "median": 5.5,
           "sd": 1.89,
           "na": 4,
-          "missing": 28,
+          "missing": 29,
           "invalid": 0,
           "low": 0,
           "high": 2,
@@ -788,7 +788,7 @@
           "median": 5,
           "sd": 1.89,
           "na": 4,
-          "missing": 28,
+          "missing": 29,
           "invalid": 0,
           "low": 1,
           "high": 1,
@@ -813,7 +813,7 @@
           "median": 5.5,
           "sd": 1.89,
           "na": 4,
-          "missing": 28,
+          "missing": 29,
           "invalid": 0,
           "low": 0,
           "high": 2,
@@ -845,7 +845,7 @@
           "median": 6,
           "sd": 2.12,
           "na": 2,
-          "missing": 28,
+          "missing": 29,
           "invalid": 0,
           "low": 1,
           "high": 3,
@@ -870,7 +870,7 @@
           "median": 5,
           "sd": 1.85,
           "na": 2,
-          "missing": 28,
+          "missing": 29,
           "invalid": 0,
           "low": 2,
           "high": 1,
@@ -895,7 +895,7 @@
           "median": 7,
           "sd": 2.32,
           "na": 2,
-          "missing": 28,
+          "missing": 29,
           "invalid": 0,
           "low": 1,
           "high": 3,
@@ -927,7 +927,7 @@
           "median": 8,
           "sd": 3.2,
           "na": 1,
-          "missing": 28,
+          "missing": 29,
           "invalid": 0,
           "low": 2,
           "high": 5,
@@ -952,7 +952,7 @@
           "median": 9,
           "sd": 3.45,
           "na": 1,
-          "missing": 28,
+          "missing": 29,
           "invalid": 0,
           "low": 2,
           "high": 5,
@@ -977,7 +977,7 @@
           "median": 7,
           "sd": 3.02,
           "na": 1,
-          "missing": 28,
+          "missing": 29,
           "invalid": 0,
           "low": 2,
           "high": 3,
@@ -992,22 +992,22 @@
       "tier": "Exotic",
       "ratings": {
         "Overall appreciation": {
-          "n": 4,
-          "mean": 5.75,
+          "n": 5,
+          "mean": 5.6,
           "distribution": [
             0,
             0,
             0,
             0,
-            2,
+            3,
             1,
             1,
             0,
             0,
             0
           ],
-          "median": 5.5,
-          "sd": 0.83,
+          "median": 5,
+          "sd": 0.8,
           "na": 6,
           "missing": 28,
           "invalid": 0,
@@ -1017,12 +1017,12 @@
           "highPercent": 0
         },
         "Gameplay enjoyment": {
-          "n": 4,
-          "mean": 6.25,
+          "n": 5,
+          "mean": 5.6,
           "distribution": [
             0,
             0,
-            0,
+            1,
             0,
             2,
             1,
@@ -1031,24 +1031,24 @@
             1,
             0
           ],
-          "median": 5.5,
-          "sd": 1.64,
+          "median": 5,
+          "sd": 1.96,
           "na": 6,
           "missing": 28,
           "invalid": 0,
-          "low": 0,
+          "low": 1,
           "high": 1,
-          "lowPercent": 0,
-          "highPercent": 25
+          "lowPercent": 20,
+          "highPercent": 20
         },
         "Perceived power level": {
-          "n": 4,
-          "mean": 5.75,
+          "n": 5,
+          "mean": 5.4,
           "distribution": [
             0,
             0,
             0,
-            1,
+            2,
             2,
             0,
             0,
@@ -1057,17 +1057,17 @@
             0
           ],
           "median": 5,
-          "sd": 1.92,
+          "sd": 1.85,
           "na": 6,
           "missing": 28,
           "invalid": 0,
-          "low": 1,
+          "low": 2,
           "high": 1,
-          "lowPercent": 25,
-          "highPercent": 25
+          "lowPercent": 40,
+          "highPercent": 20
         }
       },
-      "commentCount": 3
+      "commentCount": 4
     },
     {
       "class": "Priest",
@@ -1090,7 +1090,7 @@
           ],
           "median": 5,
           "sd": 2.87,
-          "na": 7,
+          "na": 8,
           "missing": 28,
           "invalid": 0,
           "low": 1,
@@ -1115,7 +1115,7 @@
           ],
           "median": 5,
           "sd": 3.27,
-          "na": 7,
+          "na": 8,
           "missing": 28,
           "invalid": 0,
           "low": 1,
@@ -1140,7 +1140,7 @@
           ],
           "median": 1,
           "sd": 1.89,
-          "na": 7,
+          "na": 8,
           "missing": 28,
           "invalid": 0,
           "low": 2,
@@ -1149,17 +1149,17 @@
           "highPercent": 0
         }
       },
-      "commentCount": 3
+      "commentCount": 4
     },
     {
       "class": "Priest",
       "tier": "Elementium",
       "ratings": {
         "Overall appreciation": {
-          "n": 10,
-          "mean": 7.7,
+          "n": 11,
+          "mean": 7.09,
           "distribution": [
-            0,
+            1,
             0,
             2,
             0,
@@ -1171,20 +1171,20 @@
             2
           ],
           "median": 9,
-          "sd": 2.49,
+          "sd": 3.06,
           "na": 0,
           "missing": 28,
           "invalid": 0,
-          "low": 2,
+          "low": 3,
           "high": 7,
-          "lowPercent": 20,
-          "highPercent": 70
+          "lowPercent": 27.27,
+          "highPercent": 63.64
         },
         "Gameplay enjoyment": {
-          "n": 10,
-          "mean": 7.2,
+          "n": 11,
+          "mean": 6.64,
           "distribution": [
-            0,
+            1,
             0,
             2,
             0,
@@ -1196,21 +1196,21 @@
             1
           ],
           "median": 8,
-          "sd": 2.36,
+          "sd": 2.87,
           "na": 0,
           "missing": 28,
           "invalid": 0,
-          "low": 2,
+          "low": 3,
           "high": 6,
-          "lowPercent": 20,
-          "highPercent": 60
+          "lowPercent": 27.27,
+          "highPercent": 54.55
         },
         "Perceived power level": {
-          "n": 10,
-          "mean": 6.3,
+          "n": 11,
+          "mean": 5.91,
           "distribution": [
             0,
-            0,
+            1,
             4,
             0,
             0,
@@ -1220,26 +1220,26 @@
             1,
             2
           ],
-          "median": 7,
-          "sd": 2.9,
+          "median": 6,
+          "sd": 3.03,
           "na": 0,
           "missing": 28,
           "invalid": 0,
-          "low": 4,
+          "low": 5,
           "high": 5,
-          "lowPercent": 40,
-          "highPercent": 50
+          "lowPercent": 45.45,
+          "highPercent": 45.45
         }
       },
-      "commentCount": 9
+      "commentCount": 10
     },
     {
       "class": "Death Knight",
       "tier": "Exotic",
       "ratings": {
         "Overall appreciation": {
-          "n": 8,
-          "mean": 7.38,
+          "n": 9,
+          "mean": 7.33,
           "distribution": [
             0,
             0,
@@ -1247,24 +1247,24 @@
             0,
             1,
             1,
-            3,
+            4,
             1,
             1,
             1
           ],
           "median": 7,
-          "sd": 1.49,
+          "sd": 1.41,
           "na": 0,
           "missing": 30,
           "invalid": 0,
           "low": 0,
           "high": 3,
           "lowPercent": 0,
-          "highPercent": 37.5
+          "highPercent": 33.33
         },
         "Gameplay enjoyment": {
-          "n": 8,
-          "mean": 6.88,
+          "n": 9,
+          "mean": 6.89,
           "distribution": [
             0,
             0,
@@ -1272,30 +1272,30 @@
             0,
             0,
             1,
-            2,
+            3,
             4,
             0,
             0
           ],
-          "median": 7.5,
-          "sd": 1.62,
+          "median": 7,
+          "sd": 1.52,
           "na": 0,
           "missing": 30,
           "invalid": 0,
           "low": 1,
           "high": 4,
-          "lowPercent": 12.5,
-          "highPercent": 50
+          "lowPercent": 11.11,
+          "highPercent": 44.44
         },
         "Perceived power level": {
-          "n": 8,
-          "mean": 6.63,
+          "n": 9,
+          "mean": 6.44,
           "distribution": [
             0,
             1,
             0,
             0,
-            1,
+            2,
             1,
             3,
             0,
@@ -1303,17 +1303,17 @@
             1
           ],
           "median": 7,
-          "sd": 2.29,
+          "sd": 2.22,
           "na": 0,
           "missing": 30,
           "invalid": 0,
           "low": 1,
           "high": 2,
-          "lowPercent": 12.5,
-          "highPercent": 25
+          "lowPercent": 11.11,
+          "highPercent": 22.22
         }
       },
-      "commentCount": 7
+      "commentCount": 8
     },
     {
       "class": "Death Knight",
@@ -1336,7 +1336,7 @@
           ],
           "median": 4.5,
           "sd": 1.64,
-          "na": 4,
+          "na": 5,
           "missing": 30,
           "invalid": 0,
           "low": 2,
@@ -1361,7 +1361,7 @@
           ],
           "median": 3.5,
           "sd": 2.95,
-          "na": 4,
+          "na": 5,
           "missing": 30,
           "invalid": 0,
           "low": 3,
@@ -1386,7 +1386,7 @@
           ],
           "median": 4,
           "sd": 2.59,
-          "na": 4,
+          "na": 5,
           "missing": 30,
           "invalid": 0,
           "low": 2,
@@ -1395,40 +1395,40 @@
           "highPercent": 25
         }
       },
-      "commentCount": 5
+      "commentCount": 6
     },
     {
       "class": "Death Knight",
       "tier": "Elementium",
       "ratings": {
         "Overall appreciation": {
-          "n": 6,
-          "mean": 7.5,
+          "n": 7,
+          "mean": 7.29,
           "distribution": [
             0,
             0,
             0,
             0,
             0,
-            0,
+            1,
             4,
             1,
             1,
             0
           ],
           "median": 7,
-          "sd": 0.76,
+          "sd": 0.88,
           "na": 2,
           "missing": 30,
           "invalid": 0,
           "low": 0,
           "high": 2,
           "lowPercent": 0,
-          "highPercent": 33.33
+          "highPercent": 28.57
         },
         "Gameplay enjoyment": {
-          "n": 6,
-          "mean": 8,
+          "n": 7,
+          "mean": 7.86,
           "distribution": [
             0,
             0,
@@ -1436,30 +1436,30 @@
             0,
             1,
             0,
-            0,
+            1,
             2,
             3,
             0
           ],
-          "median": 8.5,
-          "sd": 1.41,
+          "median": 8,
+          "sd": 1.36,
           "na": 2,
           "missing": 30,
           "invalid": 0,
           "low": 0,
           "high": 5,
           "lowPercent": 0,
-          "highPercent": 83.33
+          "highPercent": 71.43
         },
         "Perceived power level": {
-          "n": 6,
-          "mean": 5.5,
+          "n": 7,
+          "mean": 5.43,
           "distribution": [
             0,
             0,
             1,
             1,
-            0,
+            1,
             2,
             2,
             0,
@@ -1467,17 +1467,17 @@
             0
           ],
           "median": 6,
-          "sd": 1.5,
+          "sd": 1.4,
           "na": 2,
           "missing": 30,
           "invalid": 0,
           "low": 2,
           "high": 0,
-          "lowPercent": 33.33,
+          "lowPercent": 28.57,
           "highPercent": 0
         }
       },
-      "commentCount": 4
+      "commentCount": 5
     },
     {
       "class": "Shaman",
@@ -1501,7 +1501,7 @@
           "median": 9,
           "sd": 0.8,
           "na": 1,
-          "missing": 32,
+          "missing": 33,
           "invalid": 0,
           "low": 0,
           "high": 4,
@@ -1526,7 +1526,7 @@
           "median": 7,
           "sd": 1.67,
           "na": 1,
-          "missing": 32,
+          "missing": 33,
           "invalid": 0,
           "low": 0,
           "high": 1,
@@ -1551,7 +1551,7 @@
           "median": 7,
           "sd": 1.47,
           "na": 1,
-          "missing": 32,
+          "missing": 33,
           "invalid": 0,
           "low": 0,
           "high": 1,
@@ -1583,7 +1583,7 @@
           "median": 5,
           "sd": 0,
           "na": 5,
-          "missing": 32,
+          "missing": 33,
           "invalid": 0,
           "low": 0,
           "high": 0,
@@ -1608,7 +1608,7 @@
           "median": 7,
           "sd": 0,
           "na": 5,
-          "missing": 32,
+          "missing": 33,
           "invalid": 0,
           "low": 0,
           "high": 0,
@@ -1633,7 +1633,7 @@
           "median": null,
           "sd": null,
           "na": 6,
-          "missing": 32,
+          "missing": 33,
           "invalid": 0,
           "low": 0,
           "high": 0,
@@ -1665,7 +1665,7 @@
           "median": 8,
           "sd": 2,
           "na": 4,
-          "missing": 32,
+          "missing": 33,
           "invalid": 0,
           "low": 0,
           "high": 1,
@@ -1690,7 +1690,7 @@
           "median": 7,
           "sd": 2,
           "na": 4,
-          "missing": 32,
+          "missing": 33,
           "invalid": 0,
           "low": 0,
           "high": 1,
@@ -1715,7 +1715,7 @@
           "median": 7,
           "sd": 2,
           "na": 4,
-          "missing": 32,
+          "missing": 33,
           "invalid": 0,
           "low": 0,
           "high": 1,
@@ -1746,7 +1746,7 @@
           ],
           "median": 7,
           "sd": 1.07,
-          "na": 3,
+          "na": 4,
           "missing": 28,
           "invalid": 0,
           "low": 0,
@@ -1771,7 +1771,7 @@
           ],
           "median": 7,
           "sd": 1.55,
-          "na": 3,
+          "na": 4,
           "missing": 28,
           "invalid": 0,
           "low": 0,
@@ -1796,7 +1796,7 @@
           ],
           "median": 7,
           "sd": 1.2,
-          "na": 3,
+          "na": 4,
           "missing": 28,
           "invalid": 0,
           "low": 0,
@@ -1805,7 +1805,7 @@
           "highPercent": 28.57
         }
       },
-      "commentCount": 6
+      "commentCount": 7
     },
     {
       "class": "Mage",
@@ -1828,7 +1828,7 @@
           ],
           "median": 7,
           "sd": 1.8,
-          "na": 4,
+          "na": 5,
           "missing": 28,
           "invalid": 0,
           "low": 1,
@@ -1853,7 +1853,7 @@
           ],
           "median": 7,
           "sd": 2.58,
-          "na": 4,
+          "na": 5,
           "missing": 28,
           "invalid": 0,
           "low": 2,
@@ -1878,7 +1878,7 @@
           ],
           "median": 6.5,
           "sd": 2.57,
-          "na": 4,
+          "na": 5,
           "missing": 28,
           "invalid": 0,
           "low": 2,
@@ -1887,15 +1887,15 @@
           "highPercent": 33.33
         }
       },
-      "commentCount": 6
+      "commentCount": 7
     },
     {
       "class": "Mage",
       "tier": "Elementium",
       "ratings": {
         "Overall appreciation": {
-          "n": 9,
-          "mean": 7.11,
+          "n": 10,
+          "mean": 7.3,
           "distribution": [
             0,
             0,
@@ -1905,22 +1905,22 @@
             1,
             1,
             1,
-            2,
+            3,
             1
           ],
-          "median": 7,
+          "median": 7.5,
           "sd": 1.85,
           "na": 1,
           "missing": 28,
           "invalid": 0,
           "low": 0,
-          "high": 4,
+          "high": 5,
           "lowPercent": 0,
-          "highPercent": 44.44
+          "highPercent": 50
         },
         "Gameplay enjoyment": {
-          "n": 9,
-          "mean": 6.22,
+          "n": 10,
+          "mean": 6.5,
           "distribution": [
             1,
             0,
@@ -1930,22 +1930,22 @@
             1,
             0,
             0,
-            4,
+            5,
             0
           ],
-          "median": 6,
-          "sd": 2.78,
+          "median": 7.5,
+          "sd": 2.77,
           "na": 1,
           "missing": 28,
           "invalid": 0,
           "low": 3,
-          "high": 4,
-          "lowPercent": 33.33,
-          "highPercent": 44.44
+          "high": 5,
+          "lowPercent": 30,
+          "highPercent": 50
         },
         "Perceived power level": {
-          "n": 9,
-          "mean": 8.22,
+          "n": 10,
+          "mean": 8.2,
           "distribution": [
             0,
             0,
@@ -1954,22 +1954,22 @@
             0,
             0,
             2,
-            4,
+            5,
             2,
             1
           ],
           "median": 8,
-          "sd": 0.92,
+          "sd": 0.87,
           "na": 1,
           "missing": 28,
           "invalid": 0,
           "low": 0,
-          "high": 7,
+          "high": 8,
           "lowPercent": 0,
-          "highPercent": 77.78
+          "highPercent": 80
         }
       },
-      "commentCount": 9
+      "commentCount": 10
     },
     {
       "class": "Warlock",
@@ -1993,7 +1993,7 @@
           "median": 3.5,
           "sd": 2.28,
           "na": 3,
-          "missing": 31,
+          "missing": 32,
           "invalid": 0,
           "low": 3,
           "high": 1,
@@ -2018,7 +2018,7 @@
           "median": 3,
           "sd": 1.09,
           "na": 3,
-          "missing": 31,
+          "missing": 32,
           "invalid": 0,
           "low": 3,
           "high": 0,
@@ -2043,7 +2043,7 @@
           "median": 2.5,
           "sd": 0.83,
           "na": 3,
-          "missing": 31,
+          "missing": 32,
           "invalid": 0,
           "low": 4,
           "high": 0,
@@ -2075,7 +2075,7 @@
           "median": 6,
           "sd": 2.36,
           "na": 4,
-          "missing": 31,
+          "missing": 32,
           "invalid": 0,
           "low": 1,
           "high": 0,
@@ -2100,7 +2100,7 @@
           "median": 5,
           "sd": 2.16,
           "na": 4,
-          "missing": 31,
+          "missing": 32,
           "invalid": 0,
           "low": 1,
           "high": 0,
@@ -2125,7 +2125,7 @@
           "median": 4,
           "sd": 2.05,
           "na": 4,
-          "missing": 31,
+          "missing": 32,
           "invalid": 0,
           "low": 2,
           "high": 0,
@@ -2157,7 +2157,7 @@
           "median": 6,
           "sd": 1.94,
           "na": 2,
-          "missing": 31,
+          "missing": 32,
           "invalid": 0,
           "low": 0,
           "high": 2,
@@ -2182,7 +2182,7 @@
           "median": 6,
           "sd": 2.68,
           "na": 2,
-          "missing": 31,
+          "missing": 32,
           "invalid": 0,
           "low": 1,
           "high": 2,
@@ -2207,7 +2207,7 @@
           "median": 7,
           "sd": 0.4,
           "na": 2,
-          "missing": 31,
+          "missing": 32,
           "invalid": 0,
           "low": 0,
           "high": 0,
@@ -2239,7 +2239,7 @@
           "median": null,
           "sd": null,
           "na": 1,
-          "missing": 37,
+          "missing": 38,
           "invalid": 0,
           "low": 0,
           "high": 0,
@@ -2264,7 +2264,7 @@
           "median": null,
           "sd": null,
           "na": 1,
-          "missing": 37,
+          "missing": 38,
           "invalid": 0,
           "low": 0,
           "high": 0,
@@ -2289,7 +2289,7 @@
           "median": null,
           "sd": null,
           "na": 1,
-          "missing": 37,
+          "missing": 38,
           "invalid": 0,
           "low": 0,
           "high": 0,
@@ -2321,7 +2321,7 @@
           "median": 9,
           "sd": 0,
           "na": 0,
-          "missing": 37,
+          "missing": 38,
           "invalid": 0,
           "low": 0,
           "high": 1,
@@ -2346,7 +2346,7 @@
           "median": 9,
           "sd": 0,
           "na": 0,
-          "missing": 37,
+          "missing": 38,
           "invalid": 0,
           "low": 0,
           "high": 1,
@@ -2371,7 +2371,7 @@
           "median": 7,
           "sd": 0,
           "na": 0,
-          "missing": 37,
+          "missing": 38,
           "invalid": 0,
           "low": 0,
           "high": 0,
@@ -2403,7 +2403,7 @@
           "median": null,
           "sd": null,
           "na": 1,
-          "missing": 37,
+          "missing": 38,
           "invalid": 0,
           "low": 0,
           "high": 0,
@@ -2428,7 +2428,7 @@
           "median": null,
           "sd": null,
           "na": 1,
-          "missing": 37,
+          "missing": 38,
           "invalid": 0,
           "low": 0,
           "high": 0,
@@ -2453,7 +2453,7 @@
           "median": null,
           "sd": null,
           "na": 1,
-          "missing": 37,
+          "missing": 38,
           "invalid": 0,
           "low": 0,
           "high": 0,
@@ -2484,7 +2484,7 @@
           ],
           "median": 3,
           "sd": 1.63,
-          "na": 7,
+          "na": 8,
           "missing": 28,
           "invalid": 0,
           "low": 2,
@@ -2509,7 +2509,7 @@
           ],
           "median": 3,
           "sd": 1.63,
-          "na": 7,
+          "na": 8,
           "missing": 28,
           "invalid": 0,
           "low": 2,
@@ -2534,7 +2534,7 @@
           ],
           "median": 1,
           "sd": 0.94,
-          "na": 7,
+          "na": 8,
           "missing": 28,
           "invalid": 0,
           "low": 3,
@@ -2543,20 +2543,45 @@
           "highPercent": 0
         }
       },
-      "commentCount": 2
+      "commentCount": 3
     },
     {
       "class": "Druid",
       "tier": "Mythic",
       "ratings": {
         "Overall appreciation": {
-          "n": 8,
-          "mean": 7.75,
+          "n": 9,
+          "mean": 7.78,
           "distribution": [
             0,
             0,
             0,
             0,
+            1,
+            1,
+            1,
+            3,
+            2,
+            1
+          ],
+          "median": 8,
+          "sd": 1.47,
+          "na": 2,
+          "missing": 28,
+          "invalid": 0,
+          "low": 0,
+          "high": 6,
+          "lowPercent": 0,
+          "highPercent": 66.67
+        },
+        "Gameplay enjoyment": {
+          "n": 9,
+          "mean": 7.33,
+          "distribution": [
+            0,
+            0,
+            0,
+            1,
             1,
             1,
             1,
@@ -2565,43 +2590,18 @@
             1
           ],
           "median": 8,
-          "sd": 1.56,
-          "na": 2,
-          "missing": 28,
-          "invalid": 0,
-          "low": 0,
-          "high": 5,
-          "lowPercent": 0,
-          "highPercent": 62.5
-        },
-        "Gameplay enjoyment": {
-          "n": 8,
-          "mean": 7.25,
-          "distribution": [
-            0,
-            0,
-            0,
-            1,
-            1,
-            1,
-            1,
-            1,
-            2,
-            1
-          ],
-          "median": 7.5,
-          "sd": 1.98,
+          "sd": 1.89,
           "na": 2,
           "missing": 28,
           "invalid": 0,
           "low": 1,
-          "high": 4,
-          "lowPercent": 12.5,
-          "highPercent": 50
+          "high": 5,
+          "lowPercent": 11.11,
+          "highPercent": 55.56
         },
         "Perceived power level": {
-          "n": 8,
-          "mean": 8.38,
+          "n": 9,
+          "mean": 8.44,
           "distribution": [
             0,
             0,
@@ -2611,29 +2611,29 @@
             0,
             0,
             0,
-            6,
+            7,
             1
           ],
           "median": 9,
-          "sd": 2.06,
+          "sd": 1.95,
           "na": 2,
           "missing": 28,
           "invalid": 0,
           "low": 1,
-          "high": 7,
-          "lowPercent": 12.5,
-          "highPercent": 87.5
+          "high": 8,
+          "lowPercent": 11.11,
+          "highPercent": 88.89
         }
       },
-      "commentCount": 6
+      "commentCount": 7
     },
     {
       "class": "Druid",
       "tier": "Elementium",
       "ratings": {
         "Overall appreciation": {
-          "n": 10,
-          "mean": 7.8,
+          "n": 11,
+          "mean": 7.91,
           "distribution": [
             0,
             0,
@@ -2643,71 +2643,71 @@
             1,
             1,
             1,
-            3,
-            2
-          ],
-          "median": 8.5,
-          "sd": 1.83,
-          "na": 0,
-          "missing": 28,
-          "invalid": 0,
-          "low": 0,
-          "high": 6,
-          "lowPercent": 0,
-          "highPercent": 60
-        },
-        "Gameplay enjoyment": {
-          "n": 10,
-          "mean": 7,
-          "distribution": [
-            0,
-            0,
-            0,
-            2,
-            2,
-            0,
-            2,
-            0,
-            2,
-            2
-          ],
-          "median": 7,
-          "sd": 2.28,
-          "na": 0,
-          "missing": 28,
-          "invalid": 0,
-          "low": 2,
-          "high": 4,
-          "lowPercent": 20,
-          "highPercent": 40
-        },
-        "Perceived power level": {
-          "n": 10,
-          "mean": 8.6,
-          "distribution": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            2,
             4,
             2
           ],
           "median": 9,
-          "sd": 1.02,
+          "sd": 1.78,
           "na": 0,
           "missing": 28,
           "invalid": 0,
           "low": 0,
-          "high": 8,
+          "high": 7,
           "lowPercent": 0,
-          "highPercent": 80
+          "highPercent": 63.64
+        },
+        "Gameplay enjoyment": {
+          "n": 11,
+          "mean": 7.18,
+          "distribution": [
+            0,
+            0,
+            0,
+            2,
+            2,
+            0,
+            2,
+            0,
+            3,
+            2
+          ],
+          "median": 7,
+          "sd": 2.25,
+          "na": 0,
+          "missing": 28,
+          "invalid": 0,
+          "low": 2,
+          "high": 5,
+          "lowPercent": 18.18,
+          "highPercent": 45.45
+        },
+        "Perceived power level": {
+          "n": 11,
+          "mean": 8.55,
+          "distribution": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            3,
+            4,
+            2
+          ],
+          "median": 9,
+          "sd": 0.99,
+          "na": 0,
+          "missing": 28,
+          "invalid": 0,
+          "low": 0,
+          "high": 9,
+          "lowPercent": 0,
+          "highPercent": 81.82
         }
       },
-      "commentCount": 7
+      "commentCount": 8
     },
     {
       "class": "Demon Hunter",
@@ -2731,7 +2731,7 @@
           "median": 3.5,
           "sd": 2.5,
           "na": 0,
-          "missing": 36,
+          "missing": 37,
           "invalid": 0,
           "low": 1,
           "high": 0,
@@ -2756,7 +2756,7 @@
           "median": 3,
           "sd": 2,
           "na": 0,
-          "missing": 36,
+          "missing": 37,
           "invalid": 0,
           "low": 1,
           "high": 0,
@@ -2781,7 +2781,7 @@
           "median": 1,
           "sd": 0,
           "na": 1,
-          "missing": 36,
+          "missing": 37,
           "invalid": 0,
           "low": 1,
           "high": 0,
@@ -2813,7 +2813,7 @@
           "median": 1,
           "sd": 0,
           "na": 0,
-          "missing": 36,
+          "missing": 37,
           "invalid": 0,
           "low": 2,
           "high": 0,
@@ -2838,7 +2838,7 @@
           "median": 1,
           "sd": 0,
           "na": 0,
-          "missing": 36,
+          "missing": 37,
           "invalid": 0,
           "low": 2,
           "high": 0,
@@ -2863,7 +2863,7 @@
           "median": 1,
           "sd": 0,
           "na": 0,
-          "missing": 36,
+          "missing": 37,
           "invalid": 0,
           "low": 2,
           "high": 0,
@@ -2895,7 +2895,7 @@
           "median": 4,
           "sd": 1,
           "na": 0,
-          "missing": 36,
+          "missing": 37,
           "invalid": 0,
           "low": 1,
           "high": 0,
@@ -2920,7 +2920,7 @@
           "median": 2,
           "sd": 1,
           "na": 0,
-          "missing": 36,
+          "missing": 37,
           "invalid": 0,
           "low": 2,
           "high": 0,
@@ -2945,7 +2945,7 @@
           "median": 8,
           "sd": 1,
           "na": 0,
-          "missing": 36,
+          "missing": 37,
           "invalid": 0,
           "low": 0,
           "high": 1,
@@ -2962,46 +2962,46 @@
       "counts": {
         "50–99 hours": 13,
         "10–49 hours": 13,
-        "100–249 hours": 9,
+        "100–249 hours": 10,
         "250–500 hours": 2,
         "More than 500 hours": 1
       },
-      "answered": 38
+      "answered": 39
     },
     "difficulty": {
       "title": "What is the highest difficulty you have completed?",
       "counts": {
-        "Mythic": 25,
+        "Mythic": 26,
         "Heroic II": 4,
         "Heroic V": 8,
         "Heroic III": 1
       },
-      "answered": 38
+      "answered": 39
     },
     "playstyle": {
       "title": "How do you primarily play the game?",
       "counts": {
-        "Mostly solo": 16,
+        "Mostly solo": 17,
         "Solo and co-op equally": 9,
         "Exclusively solo": 11,
         "Mostly co-op": 2
       },
-      "answered": 38
+      "answered": 39
     },
     "choice": {
       "title": "What matters most to you when choosing an endgame set?",
       "counts": {
         "Raw damage and performance": 25,
-        "Survivability": 6,
+        "Survivability": 7,
         "Unique and creative mechanics": 24,
-        "Build flexibility": 7,
-        "Mythic difficulty viability": 14,
+        "Build flexibility": 8,
+        "Mythic difficulty viability": 15,
         "Class fantasy and visual identity": 16,
         "Solo viability": 6,
         "Ease of use": 3,
         "Co-op viability": 3
       },
-      "answered": 38
+      "answered": 39
     },
     "tradeoff": {
       "title": "Would you play a less powerful set if its gameplay was significantly more enjoyable?",
@@ -3009,21 +3009,21 @@
         "It depends on the power difference": 20,
         "Probably yes": 7,
         "Probably not": 3,
-        "Definitely yes": 8
+        "Definitely yes": 9
       },
-      "answered": 38
+      "answered": 39
     },
     "balance": {
       "title": "How balanced do you think endgame sets are against each other?",
       "counts": {
         "Some noticeable balance issues": 9,
-        "Major balance differences": 7,
+        "Major balance differences": 8,
         "A few sets are significantly stronger than the others": 13,
         "Not enough experience to judge": 6,
         "Mostly balanced": 2,
         "Very well balanced": 1
       },
-      "answered": 38
+      "answered": 39
     },
     "mythic": {
       "title": "How viable do you think endgame sets are in Mythic difficulty?",
@@ -3031,89 +3031,89 @@
         "Most endgame sets are viable": 10,
         "Not enough experience with Mythic difficulty": 13,
         "Only a few endgame sets are viable": 4,
-        "Several endgame sets are viable": 11
+        "Several endgame sets are viable": 12
       },
-      "answered": 38
+      "answered": 39
     },
     "priorities": {
       "title": "What should be the priority for future endgame set updates?",
       "counts": {
-        "Improve weaker sets": 27,
+        "Improve weaker sets": 28,
         "Rework uninteresting mechanics": 27,
         "More unique gameplay mechanics": 21,
-        "More build diversity": 24,
+        "More build diversity": 25,
         "Improve existing sets before adding new ones": 17,
         "More spell and talent synergies": 25,
-        "Improve Mythic difficulty viability": 9,
+        "Improve Mythic difficulty viability": 10,
         "More defensive and support-oriented sets": 4,
-        "Improve solo and co-op balance": 7,
+        "Improve solo and co-op balance": 8,
         "Keep the current direction": 2,
         "Reduce the power of overperforming sets": 4
       },
-      "answered": 38
+      "answered": 39
     }
   },
-  "generalCommentCount": 12,
+  "generalCommentCount": 13,
   "classExperience": {
     "Warrior": {
       "yes": 0,
       "no": 0,
-      "unanswered": 38
+      "unanswered": 39
     },
     "Paladin": {
       "yes": 0,
       "no": 0,
-      "unanswered": 38
+      "unanswered": 39
     },
     "Hunter": {
       "yes": 0,
       "no": 0,
-      "unanswered": 38
+      "unanswered": 39
     },
     "Rogue": {
       "yes": 0,
       "no": 0,
-      "unanswered": 38
+      "unanswered": 39
     },
     "Priest": {
       "yes": 0,
       "no": 0,
-      "unanswered": 38
+      "unanswered": 39
     },
     "Death Knight": {
       "yes": 0,
       "no": 0,
-      "unanswered": 38
+      "unanswered": 39
     },
     "Shaman": {
       "yes": 0,
       "no": 0,
-      "unanswered": 38
+      "unanswered": 39
     },
     "Mage": {
       "yes": 0,
       "no": 0,
-      "unanswered": 38
+      "unanswered": 39
     },
     "Warlock": {
       "yes": 0,
       "no": 0,
-      "unanswered": 38
+      "unanswered": 39
     },
     "Monk": {
       "yes": 0,
       "no": 0,
-      "unanswered": 38
+      "unanswered": 39
     },
     "Druid": {
       "yes": 0,
       "no": 0,
-      "unanswered": 38
+      "unanswered": 39
     },
     "Demon Hunter": {
       "yes": 0,
       "no": 0,
-      "unanswered": 38
+      "unanswered": 39
     }
   }
 }
